@@ -7,6 +7,11 @@ Stand: 27. November 2026 · für Benedikt Knotzer (knb)
 Übergabe für einen neuen Chat (`/uebergabe` liest diesen Abschnitt und „Offene Punkte“).
 Bei jedem Commit aktualisieren.
 
+**29.11. – Check vor W4:** Freigaben passen zum Wochengerüst (Fleisch Mo 30.11., Mischquiz SA1 Mi 02.12.,
+Feinkost Mo 14.12. nach der SA1), Fleisch-Karten stimmen 1 : 1 mit der Katalog-Lösung W4, Mischquiz SA1
+passt zur Stoffbekanntgabe (umgebaut 28.11.). Neu: auch in einem einzelnen Thema Unterthemen per Häkchen
+(SVB Mo 30.11.: Quiz Fleisch nur AMA, Nährstoffe, Handelssorten). Kürzungslisten weiter offen.
+
 **28.11. – Nachtrag 6 der Materialsammlung umgesetzt:** SA1 umgebaut (neu Reklamation und Umtausch,
 Lehrausgang Vöslauer Mi 09.12.). Neues Unterthema Reklamation (Verkauf 70–79, 10 Fragen aus IB und LB
 W3), damit auch im Mischquiz zur 1. SA. Feinkost-Freigabe vorläufig 14.12., neuer Termin offen

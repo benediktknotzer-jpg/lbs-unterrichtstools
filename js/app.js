@@ -480,26 +480,10 @@
   $('themenwahl-alle').addEventListener('click', function () { setzeAlleThemen(true); });
   $('themenwahl-keine').addEventListener('click', function () { setzeAlleThemen(false); });
 
+  // Themen (Mischung) bzw. Unterthemen (einzelnes Thema) zum An- und Abhaken
   function fuelleUnterthemen() {
-    var t = gewaehlt;
-    $('einst-themenwahl').hidden = !t.mix;
-    $('einst-unterthema-feld').hidden = !!t.mix;
-    if (t.mix) { fuelleThemenwahl(); return; }
-    var pool = poolFuer(t.fragen, gewaehlteArt());
-    var sel = $('einst-unterthema');
-    var vorher = sel.value;
-    leere(sel);
-    var alle = el('option', null, (t.mix ? 'Alle Themen (' : 'Alle Unterthemen (') + pool.length + ')');
-    alle.value = '';
-    sel.appendChild(alle);
-    var namen = [];
-    unterthemen(pool).forEach(function (u) {
-      var o = el('option', null, u.name + ' (' + u.anzahl + ')');
-      o.value = u.name;
-      sel.appendChild(o);
-      namen.push(u.name);
-    });
-    sel.value = namen.indexOf(vorher) >= 0 ? vorher : '';
+    $('themenwahl-titel').textContent = gewaehlt.mix ? 'Themen' : 'Unterthemen';
+    fuelleThemenwahl();
   }
 
   function oeffneEinstellungen(t) {
@@ -514,7 +498,6 @@
     $('einst-modus').querySelector('input[value="ueben"]').closest('label').hidden = !hatQuiz;
     setzeArt(hatQuiz ? 'ueben' : 'karten');
 
-    $('einst-unterthema').value = '';
     abgewaehlt = {};
     fuelleUnterthemen();
     aktualisiereInfo();
@@ -522,10 +505,8 @@
   }
 
   function gefilterteFragen() {
-    var pool = poolFuer(gewaehlt.fragen, gewaehlteArt());
-    if (gewaehlt.mix) return pool.filter(function (f) { return !abgewaehlt[f.thema]; });
-    var filter = $('einst-unterthema').value;
-    return pool.filter(function (f) { return !filter || f.thema === filter; });
+    return poolFuer(gewaehlt.fragen, gewaehlteArt())
+      .filter(function (f) { return !abgewaehlt[f.thema]; });
   }
 
   function gewaehlteAnzahl(verfuegbar) {
@@ -549,7 +530,7 @@
       text += ' Für das Smartboard: nur Multiple Choice und Richtig/Falsch, ' + KLASSE_SEKUNDEN +
         ' Sekunden je Frage, zwei Teams mit A-B-C-D-Karten.';
     }
-    if (!n && gewaehlt.mix) text = 'Bitte haken Sie mindestens ein Thema an.';
+    if (!n) text = gewaehlt.mix ? 'Bitte haken Sie mindestens ein Thema an.' : 'Bitte haken Sie mindestens ein Unterthema an.';
     $('einst-info').textContent = text;
     $('einst-start').textContent = art === 'karten' ? 'Karteikarten starten'
       : art === 'klasse' ? 'Klassenquiz starten' : 'Quiz starten';
@@ -557,7 +538,6 @@
   }
 
   $('einst-modus').addEventListener('change', function () { fuelleUnterthemen(); aktualisiereInfo(); });
-  $('einst-unterthema').addEventListener('change', aktualisiereInfo);
   $('einst-anzahl').addEventListener('change', aktualisiereInfo);
   $('einst-zurueck').addEventListener('click', function () { zeige('start', 'push'); });
   $('einst-start').addEventListener('click', function () {

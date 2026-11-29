@@ -5,7 +5,7 @@ Interaktive Web-Tools für den Unterricht an der LBS Theresienfeld (BLAM, FP)
 
 Ein Quiz für Lehrlinge im Lebensmittel-Großhandel (2. Klasse Fachpraktikum), optimiert fürs Handy.
 
-- Themenauswahl, optional Filter nach Unterthema, 5 / 10 / 20 / 30 / 50 / alle Fragen
+- Themenauswahl, Unterthemen zum An- und Abhaken (z. B. nur AMA, Ernährung und Grundlagen), 5 / 10 / 20 / 30 / 50 / alle Fragen
 - **„Alle Themen gemischt“** steht automatisch oben. Bei allen Mischungen (auch den
   Schularbeits-Wiederholungen) hakt man die Themen an, die drankommen sollen, z. B. nur Milch und Käse
 - Fragen und Antworten werden bei jedem Durchgang gemischt
