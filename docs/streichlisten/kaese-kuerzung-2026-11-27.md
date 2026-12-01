@@ -1,5 +1,7 @@
 # Kürzung: Käse (27.11.2026)
 
+> **Erledigt 01.12.2026 (Durchsicht Benedikt):** Die meisten Vorschläge bleiben. Gestrichen wurden nur 1, 17, 19, 24, 34, 40, 41, 44, 45, 47, 51, 69, 70, 72. Quizfragen jetzt 71 (vorher 85); alle anderen Nummern unter „Wird gestrichen“ hat Benedikt behalten.
+
 Quizfragen jetzt: **85** · bleiben: **38** · gestrichen werden: **47** · Karteikarten: alle bleiben (= Fragenkatalog 1 : 1).
 
 **Anlass:** Rückmeldung aus der 2GH2b (Käsequiz, 23.–25.11.): zu viele kleine Fragen, „900 Fragen?“. Benedikt 27.11.: Themen nach Wochenplan freischalten und je Thema kürzen.

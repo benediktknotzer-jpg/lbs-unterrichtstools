@@ -1,5 +1,7 @@
 # Kürzung: Milch & Milchprodukte (27.11.2026)
 
+> **Erledigt 01.12.2026 (Durchsicht Benedikt):** Die meisten Vorschläge bleiben. Gestrichen wurden nur 44, 50, 54, 56, 63, 74. Quizfragen jetzt 66 (vorher 72); alle anderen Nummern unter „Wird gestrichen“ hat Benedikt behalten.
+
 Quizfragen jetzt: **72** · bleiben: **31** · gestrichen werden: **41** · Karteikarten: alle bleiben (= Fragenkatalog 1 : 1).
 
 **Anlass:** Rückmeldung aus der 2GH2b (Käsequiz, 23.–25.11.): zu viele kleine Fragen, „900 Fragen?“. Benedikt 27.11.: Themen nach Wochenplan freischalten und je Thema kürzen.

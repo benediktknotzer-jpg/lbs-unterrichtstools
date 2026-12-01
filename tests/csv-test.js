@@ -153,12 +153,12 @@ test('zugaenge.json: gültig, keine doppelten Codes, Klassen und Themen vorhande
   }
 });
 
-test('Fleisch & Rindfleisch: 81 Quizfragen, 8 offene Antworten, 12 Karteikarten (= Fragenkatalog W4), alle RF mit Erklärung', function () {
+test('Fleisch & Rindfleisch: 74 Quizfragen (gekürzt 01.12.), 8 offene Antworten, 12 Karteikarten (= Fragenkatalog W4), alle RF mit Erklärung', function () {
   var erg = Q.ladeFragen(fs.readFileSync(path.join(daten, 'fleisch-rindfleisch.csv'), 'utf8'));
-  assert.strictEqual(erg.fragen.length, 101);
+  assert.strictEqual(erg.fragen.length, 86);
   var typen = {};
   erg.fragen.forEach(function (f) { typen[f.typ] = (typen[f.typ] || 0) + 1; });
-  assert.deepStrictEqual(typen, { MC: 56, RF: 11, ZU: 9, MM: 5, OF: 12, OA: 8 });
+  assert.deepStrictEqual(typen, { MC: 46, RF: 8, ZU: 8, MM: 4, OF: 12, OA: 8 });
   erg.fragen.filter(function (f) { return f.typ === 'RF'; }).forEach(function (f) {
     assert.ok(f.erklaerung, 'RF Nr. ' + f.nr + ' ohne Erklärung');
   });
@@ -199,9 +199,9 @@ test('Windows-1252-Datei wird mit Hinweis gelesen', function () {
   assert.ok(d.hinweis && d.hinweis.indexOf('UTF-8') >= 0);
 });
 
-test('Käse: 75 Quizfragen in allen sechs Typen, 10 offene Antworten und 16 Karteikarten (= Fragenkatalog W2)', function () {
+test('Käse: 71 Quizfragen (gekürzt 01.12.) in allen sechs Typen, 10 offene Antworten und 16 Karteikarten (= Fragenkatalog W2)', function () {
   var erg = Q.ladeFragen(fs.readFileSync(path.join(daten, 'kaese.csv'), 'utf8'));
-  assert.strictEqual(erg.fragen.length, 101);
+  assert.strictEqual(erg.fragen.length, 87);
   var typen = {};
   erg.fragen.forEach(function (f) { typen[f.typ] = (typen[f.typ] || 0) + 1; });
   assert.deepStrictEqual(Object.keys(typen).sort(), ['LT', 'MC', 'MM', 'OA', 'OF', 'RF', 'RH', 'ZU']);

@@ -7,6 +7,12 @@ Stand: 27. November 2026 · für Benedikt Knotzer (knb)
 Übergabe für einen neuen Chat (`/uebergabe` liest diesen Abschnitt und „Offene Punkte“).
 Bei jedem Commit aktualisieren.
 
+**01.12. – Kürzung Milch, Käse, Fleisch nach Durchsicht Benedikt:** Benedikt hat die meisten Vorschläge
+behalten. Gestrichen: Fleisch 6, 47, 56, 60, 62, 64, 65–71, 76, 80 (Teilstücke außer Garstufen 72),
+Milch 44, 50, 54, 56, 63, 74, Käse 1, 17, 19, 24, 34, 40, 41, 44, 45, 47, 51, 69, 70, 72. Quizfragen jetzt
+Fleisch 74, Milch 66, Käse 71; Karteikarten unverändert. Mischquiz SA1 ohne das leere Unterthema
+„Teilstücke Rind“. Für die übrigen Themen gilt: Liste vor der Freigabe, Benedikt nennt, was bleibt.
+
 **01.12. – Aufgaben der Verpackung nach Fachkonvention 10 (Meldung der Materialsammlung):** Verkauf 33 (MM)
 und Karte 63 auf Schutzaufgabe · Lageraufgabe (Lagern und Transportieren) · Informationsaufgabe ·
 Verkaufsaufgabe (Terminal Kap. 18.3, S. 100–101, Katalog W4 Teil 1 Nr. 13); die alte Form „Schützen ·

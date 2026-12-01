@@ -1,5 +1,7 @@
 # Kürzung: Fleisch & Rindfleisch (27.11.2026)
 
+> **Erledigt 01.12.2026 (Durchsicht Benedikt):** Die meisten Vorschläge bleiben. Gestrichen wurden nur 6, 47, 56, 60, 62, 64, 65, 66, 67, 68, 69, 70, 71, 76, 80. Quizfragen jetzt 74 (vorher 89); alle anderen Nummern unter „Wird gestrichen“ hat Benedikt behalten.
+
 Quizfragen jetzt: **89** · bleiben: **30** · gestrichen werden: **59** · Karteikarten: alle bleiben (= Fragenkatalog 1 : 1).
 
 **Anlass:** Rückmeldung aus der 2GH2b (Käsequiz, 23.–25.11.): zu viele kleine Fragen, „900 Fragen?“. Benedikt 27.11.: Themen nach Wochenplan freischalten und je Thema kürzen.

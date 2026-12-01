@@ -5,7 +5,7 @@
     "auswahl": {
       "milch-milchprodukte.csv": { "ohne": ["Zusammensetzung", "Sauermilch und Rahm"] },
       "kaese.csv": { "ohne": ["Lagerung & Service"] },
-      "fleisch-rindfleisch.csv": { "ohne": ["Teilstücke Rind", 72] },
+      "fleisch-rindfleisch.csv": { "ohne": [72] },
       "beratungsfaelle.csv": { "nur": ["Milch", "Käse", "Fleisch", "Verkaufsgespräch"] }
     } },
   { "titel": "Wiederholung zur 2. Schularbeit", "klassen": ["2"],
