@@ -7,6 +7,12 @@ Stand: 27. November 2026 · für Benedikt Knotzer (knb)
 Übergabe für einen neuen Chat (`/uebergabe` liest diesen Abschnitt und „Offene Punkte“).
 Bei jedem Commit aktualisieren.
 
+**01.12. – Aufgaben der Verpackung nach Fachkonvention 10 (Meldung der Materialsammlung):** Verkauf 33 (MM)
+und Karte 63 auf Schutzaufgabe · Lageraufgabe (Lagern und Transportieren) · Informationsaufgabe ·
+Verkaufsaufgabe (Terminal Kap. 18.3, S. 100–101, Katalog W4 Teil 1 Nr. 13); die alte Form „Schützen ·
+Transportieren und lagern · Informieren und werben · Portionieren“ kommt in der App nicht mehr vor. Neu
+ZU 80 (Beispiel → Aufgabe, andere Beispiele als SA1 Aufgabe 6a).
+
 **29.11. – Check vor W4:** Freigaben passen zum Wochengerüst (Fleisch Mo 30.11., Mischquiz SA1 Mi 02.12.,
 Feinkost Mo 14.12. nach der SA1), Fleisch-Karten stimmen 1 : 1 mit der Katalog-Lösung W4, Mischquiz SA1
 passt zur Stoffbekanntgabe (umgebaut 28.11.). Neu: auch in einem einzelnen Thema Unterthemen per Häkchen

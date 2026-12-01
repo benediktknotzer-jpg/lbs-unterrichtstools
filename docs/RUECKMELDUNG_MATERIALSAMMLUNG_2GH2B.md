@@ -185,3 +185,11 @@ Lehrausgang: **keine Quizfragen** (was gezeigt wird, steht erst am 09.12. fest).
 Antwortmuster (Regel Benedikt 27.11.2026, Lernlog Teil B Nr. 6): In den Mischquiz bitte darauf
 achten, dass Zuordnungen und Richtig/Falsch-Folgen nicht regelmäßig wechseln; die App mischt die
 Antworten, die Reihenfolge der Fragen in Kartenstapeln aber nicht immer.
+
+## 7. Meldung 01.12.2026 — Aufgaben der Verpackung
+
+**Nachgezogen 01.12. (Quiz-Repository):** `verkauf-marketing.csv` Nr. 33 (MM) und Nr. 63 (Karte) nennen
+jetzt die vier Aufgaben nach Fachkonvention 10 und Katalog W4 Teil 1 Nr. 13: Schutzaufgabe · Lageraufgabe
+(Lagern und Transportieren) · Informationsaufgabe · Verkaufsaufgabe (Terminal Kap. 18.3, S. 100–101).
+Neu Nr. 80 (ZU, Beispiel → Aufgabe) mit eigenen Beispielen (Eierschachtel, Gitterboxen, Etikett,
+Geschenkverpackung), keines aus SA1 Aufgabe 6a. Die alte Form kommt in keiner Quizdatei mehr vor.
