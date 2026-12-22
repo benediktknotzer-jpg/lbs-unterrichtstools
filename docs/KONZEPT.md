@@ -1,11 +1,19 @@
 # Konzept: Warenkunde-Quiz mit Klassen-Freigabe
 
-Stand: 27. November 2026 · für Benedikt Knotzer (knb)
+Stand: 22. Dezember 2026 · für Benedikt Knotzer (knb)
 
 ## Stand
 
 Übergabe für einen neuen Chat (`/uebergabe` liest diesen Abschnitt und „Offene Punkte“).
 Bei jedem Commit aktualisieren.
+
+**22.12. – Durchsicht mit Opus 5.6:** Drei Freigaben an das Wochengerüst angeglichen: Inventur Sa 09.01.
+(statt 11.01.), „Wiederholung zur 2. Schularbeit“ Mi 13.01. (statt 18.01., ein Tag vor der SA),
+Kindernährmittel Mi 20.01. (statt 18.01.). In Mischungen kommt eine Multiple-Choice-Frage, die in zwei
+Dateien steht (acht Beratungsfälle), nur noch einmal vor: Wiederholung SA1 261, SA2 476 Fragen. Mit
+gestelltem Datum für 22.12., 09.01., 13.01. und 20.01. geprüft. Vorschläge für die nächste Stufe:
+`docs/IDEEN_NAECHSTE_STUFE.md`. **Bis Fr 08.01.:** Fette, Kakao, Diät, Bio und Kindernährmittel auf die
+Fragenkataloge ausrichten. Feinkost, Eier und Fische gingen im Dezember ohne Kürzungsliste online.
 
 **01.12. – Kürzung Milch, Käse, Fleisch nach Durchsicht Benedikt:** Benedikt hat die meisten Vorschläge
 behalten. Gestrichen: Fleisch 6, 47, 56, 60, 62, 64, 65–71, 76, 80 (Teilstücke außer Garstufen 72),

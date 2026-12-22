@@ -212,7 +212,9 @@
 
   // Fragen der genannten Themen übernehmen; Unterthema ist dann das ursprüngliche Thema.
   // „auswahl“: { "datei.csv": { "nur": [...] } oder { "ohne": [...] } } schränkt eine Datei ein.
+  // Steht dieselbe Frage in zwei Dateien (Beratungsfälle und Thema), kommt sie nur einmal hinein.
   function stelleMischungZusammen(mischung, alle) {
+    var schonDrin = {};
     mischung.mix.forEach(function (datei) {
       var quelle = alle.filter(function (t) { return t.datei === datei; })[0];
       if (!quelle) {
@@ -225,6 +227,11 @@
       quelle.fragen.forEach(function (f) {
         if (nur && !trifft(nur, f)) return;
         if (trifft(ohne, f)) return;
+        // Nur Multiple Choice vergleichen: „Ordnen Sie zu.“ steht zu Recht bei vielen Fragen
+        if (f.typ === 'MC') {
+          if (schonDrin[f.frage]) return;
+          schonDrin[f.frage] = true;
+        }
         var kopie = {};
         for (var k in f) if (Object.prototype.hasOwnProperty.call(f, k)) kopie[k] = f[k];
         kopie.thema = quelle.titel;
