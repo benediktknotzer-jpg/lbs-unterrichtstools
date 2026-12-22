@@ -148,3 +148,16 @@ und `…_Teil_2.docx`) nachziehen.
 | Teil 2 „Was ist Kochfischware?“ | Antwort ohne Buchstelle | Das Buch (S. 158) nennt Kochfischware nicht | nur zur Kenntnis; die Karte bleibt im Katalog-Wortlaut |
 
 Kleinigkeiten, die das Quiz schon richtig hat: „Meistgekaufter Konsumfisch“, „reich an Mineralstoffen“.
+
+## J · Nachtrag 22.12.2026: Katalog-Lösung Kindernährmittel W9 (bis Mi 20.01.)
+
+Frage 10 sagt bei Säften, Früchten und Gemüse „ab dem 4. Monat“, Frage 5 lässt Beikost erst „ab dem 5.
+Lebensmonat (17. Lebenswoche)“ zu. Das Infoblatt W8 sagt „nach dem 4. Monat“, das passt zusammen. Vorschlag:
+Frage 10 auf „nach dem 4. Monat“ ändern. Die Quiz-Karte steht schon so.
+
+## K · Nachtrag 22.12.2026: Infoblatt Textile Rohstoffe und Flächengebilde (bis Di 26.01.)
+
+- „Gewirk (Kettenware)“: Es gibt auch Kulierwirkware, also ist Gewirk nicht gleich Kettenware. Sicher ist: Beim Gestrick
+  entstehen die Maschen einer Reihe nacheinander, beim Gewirk viele auf einmal.
+- „laufmaschensicherer“ ist nur für Kettenwirkware belegt, „lässt sich aufribbeln“ als Unterschied gar nicht.
+- Leinwandbindung „einfachste und festeste“: „einfachste“ ist belegt, „festeste“ nicht.

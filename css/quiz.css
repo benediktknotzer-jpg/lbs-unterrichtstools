@@ -832,6 +832,7 @@ span.feld.luecke.ist-falsch strong {
 /* Beide Seiten liegen in derselben Rasterzelle – die Karte ist so hoch wie die längere Seite */
 .karte-innen {
   display: grid;
+  grid-template-columns: minmax(0, 1fr); /* sonst sprengt ein langes Wort die Karte */
   transform-style: preserve-3d;
   transition: transform 0.5s ease;
 }

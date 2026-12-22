@@ -7,6 +7,19 @@ Stand: 22. Dezember 2026 · für Benedikt Knotzer (knb)
 Übergabe für einen neuen Chat (`/uebergabe` liest diesen Abschnitt und „Offene Punkte“).
 Bei jedem Commit aktualisieren.
 
+**22.12. – Fette, Kakao, Diät, Bio, Kindernährmittel auf die Fragenkataloge W8/W9 ausgerichtet:** 56 Karten
+im Wortlaut der Katalog-Lösungen (Fette 12, Kakao 20, Diät 7, Bio 5, Kindernährmittel 12), 20 Karten ohne
+eigene Katalogfrage gestrichen. 18 offene Antworten neu (Fette, Kakao, Diät je 6, mit 80 Probeantworten gegen
+`js/oa.js` geprüft). Bio-Kontrollnummer auf zwei Fragen gekürzt (wozu, wo), unabhängig vom Format. Sieben
+Richtig/Falsch-Aussagen umgedreht, weil „falsch“ fast immer stimmte (Diät jetzt 5 : 5, Bio 4 : 4). Damit sind
+alle Themen mit Fragenkatalog ausgerichtet. **Offen:** Zahlen Kuvertüre und weiße Schokolade (Buch S. 251) und
+„nach dem 4. Monat“ (Buch S. 206) selbst nachlesen, dafür muss Benedikt bei digi4school angemeldet sein.
+
+**22.12. – Textilien geprüft (11 Zeilen „bitte prüfen“ zu den Flächengebilden):** Belegt mit Wikipedia
+(Maschenware, Gewirke, Gewebe, Vliesstoff), unternehmerweb.at (Grundbindungen), Lehrmaterial Textiltechnik Hessen
+(Vliesstoffe) und Nähanleitungen (Einrollen, Ausfransen). Geändert: Gestrick/Gewirk (19, 51) unterscheidet jetzt, wie
+die Maschen entstehen, weil Gewirk nicht dasselbe ist wie Kettenware; „festeste Bindung“ (17, 50) war nicht belegbar.
+
 **22.12. – Rückblick und Schularbeits-Probe gebaut (Auftrag Benedikt):** Rückblick = 5 Fragen zum
 Stundeneinstieg aus den Freigabe-Daten (2 letzter Tag, 2 Tag davor, 1 ältere), ohne Note. Probe zur 2.
 Schularbeit = 20 Fragen aus allen Themen, erscheint mit dem Mischquiz am Mi 13.01. **Benedikt 22.12.:** Die
@@ -19,8 +32,7 @@ Lehrkraft mit `&datum=JJJJ-MM-TT`. Für den III. LG: Probe zur 1. SA in `themen.
 Kindernährmittel Mi 20.01. (statt 18.01.). In Mischungen kommt eine Multiple-Choice-Frage, die in zwei
 Dateien steht (acht Beratungsfälle), nur noch einmal vor: Wiederholung SA1 261, SA2 476 Fragen. Mit
 gestelltem Datum für 22.12., 09.01., 13.01. und 20.01. geprüft. Vorschläge für die nächste Stufe:
-`docs/IDEEN_NAECHSTE_STUFE.md`. **Bis Fr 08.01.:** Fette, Kakao, Diät, Bio und Kindernährmittel auf die
-Fragenkataloge ausrichten. Feinkost, Eier und Fische gingen im Dezember ohne Kürzungsliste online.
+`docs/IDEEN_NAECHSTE_STUFE.md`. Feinkost, Eier und Fische gingen im Dezember ohne Kürzungsliste online.
 
 **01.12. – Kürzung Milch, Käse, Fleisch nach Durchsicht Benedikt:** Benedikt hat die meisten Vorschläge
 behalten. Gestrichen: Fleisch 6, 47, 56, 60, 62, 64, 65–71, 76, 80 (Teilstücke außer Garstufen 72),

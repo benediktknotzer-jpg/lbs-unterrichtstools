@@ -45,9 +45,9 @@ Zeilen werden abgehakt (✔ mit Datum).
 | ✔ 27.11. | Freischalten nach Wochenplan (`freigabe` in `zugaenge.json`), Anzahl 30/50, Themen in Mischungen anhakbar. Käse „leicht“ = Fett insgesamt, nicht F.i.T. (79, 102, 111), Erklärung Mozzarella (113). | 3, 8 |
 | ✔ 28.11. | Rückmeldung Nachtrag 6: Reklamation und Umtausch (Verkauf 70–79) für SA1 und Mischquiz, Freigabe Feinkost vorläufig 14.12. (Lehrausgang Vöslauer Mi 09.12.). | 8 |
 | ✔ 01.12. | Kürzung nach Durchsicht Benedikt (behält die meisten Vorschläge): Milch 72 → 66, Käse 85 → 71, Fleisch 89 → 74; Teilstücke Rind gestrichen, Garstufen 72 bleiben (Nr. 7 damit geändert). Übrige Themen jeweils vor ihrer Freigabe. | 3, 7 |
-| Fr 08.01. | Fette (Karte 4 neu, 79, 85, 88 streichen, OA), Kakao (OA), Diät (74, 75 streichen, OF 66 Hafer am Buch, OA), Bio (11, 12 vervollständigen, 45, 47, 51–54 streichen, Kontrollnummer auf 2), Kindernährmittel (6, 11 vervollständigen, 50, 55 streichen, „ab dem 4. Monat“). | 2, 12, 13 |
+| ✔ 22.12. | Fette (Karte 4 neu, 79, 85, 88 streichen, OA), Kakao (OA), Diät (74, 75 streichen, OF 66 Hafer am Buch, OA), Bio (11, 12 vervollständigen, 45, 47, 51–54 streichen, Kontrollnummer auf 2), Kindernährmittel (6, 11 vervollständigen, 50, 55 streichen, „ab dem 4. Monat“). | 2, 12, 13 |
 | Di 12.01. | Mischquiz zur 2. SA gegen SA2 II. LG und Stoffbekanntgabe (Feinkost-Film und Großhandel danach). | 8, 11 |
-| Fr 22.01. | Textilien: 11 Fragen mit zwei Quellen prüfen. | 14 |
+| ✔ 22.12. | Textilien: 11 Fragen mit zwei Quellen prüfen. | 14 |
 
 Nebenbei beim Ausrichten: Wochennummern in `quelle` auf den II. LG umstellen.
 
