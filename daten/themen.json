@@ -19,15 +19,15 @@
                                        "Diätetische Lebensmittel", "Biowaren"] }
     },
     "probe": { "titel": "Probe zur 2. Schularbeit", "verteilung": [
-      { "datei": "feinkost-zusatzverkauf.csv", "anzahl": 2, "ohne": ["Ergänzung, Zusatz, Ersatz", "Verkaufen im Großhandel"] },
+      { "datei": "feinkost-zusatzverkauf.csv", "anzahl": 2, "offen": 1, "ohne": ["Ergänzung, Zusatz, Ersatz", "Verkaufen im Großhandel"] },
       { "datei": "feinkost-zusatzverkauf.csv", "anzahl": 1, "nur": ["Ergänzung, Zusatz, Ersatz", "Verkaufen im Großhandel"] },
-      { "datei": "eier.csv", "anzahl": 3 },
-      { "datei": "fische.csv", "anzahl": 3 },
-      { "datei": "inventurdifferenzen.csv", "anzahl": 2 },
+      { "datei": "eier.csv", "anzahl": 3, "offen": 1 },
+      { "datei": "fische.csv", "anzahl": 3, "offen": 1 },
+      { "datei": "inventurdifferenzen.csv", "anzahl": 2, "offen": 1 },
       { "datei": "speisefette-oele.csv", "anzahl": 2 },
       { "datei": "kakao-schokolade.csv", "anzahl": 1 },
-      { "datei": "diaetetische-lebensmittel.csv", "anzahl": 3 },
-      { "datei": "biowaren.csv", "anzahl": 2 },
+      { "datei": "diaetetische-lebensmittel.csv", "anzahl": 3, "offen": 1 },
+      { "datei": "biowaren.csv", "anzahl": 2, "offen": 1 },
       { "datei": "beratungsfaelle.csv", "anzahl": 1 }
     ] } },
   { "titel": "Milch & Milchprodukte", "datei": "milch-milchprodukte.csv", "klassen": ["2"] },

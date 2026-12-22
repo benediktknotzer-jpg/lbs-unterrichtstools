@@ -26,7 +26,7 @@ Zeilen werden abgehakt (✔ mit Datum).
 | 14 | Textilien, 11 Fragen „bitte prüfen“ | **Claude prüft mit zwei unabhängigen Quellen**, ohne Beleg streichen. |
 | 15 | W10-Kataloge | **Kein DOCX-Katalog.** Karteikarten bleiben, wie sie sind. |
 | 16 | Verkaufsstoff ohne Quiz | **Kein Quiz**, Punkt geschlossen. |
-| 17 | Wirkung messen | **Auf SA1 II. LG verlegt:** Nach dem 14.12. nennt Benedikt die Durchschnittspunkte je Aufgabe ohne Namen, Vergleich im Chat, nichts ins Repository. |
+| 17 | Wirkung messen | **Auf SA1 II. LG verlegt:** Nach dem 14.12. nennt Benedikt die Durchschnittspunkte je Aufgabe ohne Namen, Vergleich im Chat, nichts ins Repository. **Ausgewertet 22.12. im Chat.** |
 | 18 | Zugang mit Code | **Noch nicht eingesetzt:** Das Quiz kommt erst **Mo 16.11.** zum ersten Mal mit `2GH2B-MILCH` in die Klasse. |
 
 ## Umsetzungsplan (Claude, hier im Repository)

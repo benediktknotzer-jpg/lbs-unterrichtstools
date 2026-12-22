@@ -11,8 +11,8 @@ Ein Quiz für Lehrlinge im Lebensmittel-Großhandel (2. Klasse Fachpraktikum), o
 - **Rückblick** (ganz oben): 5 Fragen zum Einstieg in die Stunde, 2 vom letzten Unterrichtstag, 2 vom Tag
   davor, 1 ältere. Die App rechnet das aus `freigabe` in `daten/zugaenge.json` aus; das Thema von heute
   zählt noch nicht. Ohne Note. Ein Thema mit `"rueckblick": false` in `themen.json` kommt nicht vor.
-- **Probe zur Schularbeit:** 20 Fragen mit Note aus allen Themen der Schularbeit (`"probe"` beim
-  Mischquiz in `themen.json`). Erscheint zusammen mit dem Mischquiz.
+- **Probe zur Schularbeit:** 20 Fragen mit Note aus allen Themen der Schularbeit, mindestens 5 davon
+  offen (OA, am Smartboard keine) (`"probe"` beim Mischquiz in `themen.json`). Erscheint zusammen mit dem Mischquiz.
 - **Vorschau für die Lehrkraft:** `&datum=2027-01-13` hinten an der Adresse zeigt die Seite, wie sie an
   diesem Tag aussieht
 - Fragen und Antworten werden bei jedem Durchgang gemischt
@@ -233,7 +233,7 @@ Karteikarten und nicht im Klassenquiz.
 | `falsch3` | bleibt leer |
 
 ```
-105;Sauermilch und Rahm;OA;Nennen Sie zwei Sauermilchprodukte.;Zum Beispiel Sauermilch, Joghurt, Buttermilch, Skyr, Kefir.;Joghurt/Jogurt | Buttermilch | Skyr | Sauermilch | Kefir;2;;SA1 Aufgabe 3g
+105;Sauermilch und Rahm;OA;Nennen Sie zwei Sauermilchprodukte.;Zum Beispiel Sauermilch, Joghurt, Buttermilch, Skyr, Kefir.;Joghurt/Jogurt | Buttermilch | Skyr | Sauermilch | Kefir;2;;Buch S. 92–93
 ```
 
 So nachsichtig ist die Korrektur (`js/oa.js`): Groß- und Kleinschreibung, Umlaute (`ae` = `ä`),
@@ -310,12 +310,12 @@ genannten Unterthemen, `"ohne"` lässt sie weg. Eine Zahl statt eines Textes mei
 kaputt, wenn ein Handy kurz noch die alte Fassung hat.
 
 Mit `"probe"` bekommt eine Mischung eine **Schularbeits-Probe**. `verteilung` nennt je Datei die `anzahl`
-der Fragen, freiwillig mit `"nur"` oder `"ohne"` für Unterthemen; zusammen müssen es 20 sein (prüft
-`tests/csv-test.js`). Gezogen wird nur aus dem Stoff der Mischung:
+der Fragen, freiwillig mit `"nur"` oder `"ohne"` für Unterthemen und mit `"offen"` = wie viele davon offene Antworten
+(OA) sind; zusammen müssen es 20 sein, mindestens 5 offen (prüft `tests/csv-test.js`). Gezogen wird nur aus dem Stoff der Mischung:
 
 ```json
 "probe": { "titel": "Probe zur 2. Schularbeit", "verteilung": [
-  { "datei": "eier.csv", "anzahl": 3 },
+  { "datei": "eier.csv", "anzahl": 3, "offen": 1 },
   { "datei": "feinkost-zusatzverkauf.csv", "anzahl": 1, "nur": ["Ergänzung, Zusatz, Ersatz"] }
 ] }
 ```

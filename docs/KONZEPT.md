@@ -7,13 +7,21 @@ Stand: 22. Dezember 2026 · für Benedikt Knotzer (knb)
 Übergabe für einen neuen Chat (`/uebergabe` liest diesen Abschnitt und „Offene Punkte“).
 Bei jedem Commit aktualisieren.
 
+**22.12. – Probe zur 2. Schularbeit mit offenen Fragen (Auftrag Benedikt):** 6 der 20 Fragen sind jetzt offene
+Antworten, je eine aus Feinkost, Eier, Fische, Inventur, Diät und Bio (`"offen"` in `themen.json`, am Smartboard
+nur geschlossene). Dafür 21 offene Fragen neu: Feinkost 6, Fische 6, Inventur 4, Bio 5, mit 95 Probeantworten
+gegen `js/oa.js` geprüft.
+
 **22.12. – Fette, Kakao, Diät, Bio, Kindernährmittel auf die Fragenkataloge W8/W9 ausgerichtet:** 56 Karten
 im Wortlaut der Katalog-Lösungen (Fette 12, Kakao 20, Diät 7, Bio 5, Kindernährmittel 12), 20 Karten ohne
 eigene Katalogfrage gestrichen. 18 offene Antworten neu (Fette, Kakao, Diät je 6, mit 80 Probeantworten gegen
 `js/oa.js` geprüft). Bio-Kontrollnummer auf zwei Fragen gekürzt (wozu, wo), unabhängig vom Format. Sieben
 Richtig/Falsch-Aussagen umgedreht, weil „falsch“ fast immer stimmte (Diät jetzt 5 : 5, Bio 4 : 4). Damit sind
-alle Themen mit Fragenkatalog ausgerichtet. **Offen:** Zahlen Kuvertüre und weiße Schokolade (Buch S. 251) und
-„nach dem 4. Monat“ (Buch S. 206) selbst nachlesen, dafür muss Benedikt bei digi4school angemeldet sein.
+alle Themen mit Fragenkatalog ausgerichtet. Im Buch nachgelesen am 22.12.: Weiße Schokolade 20 %, 14 % und 3,5 % (S. 249), Süßkraft der Süßstoffe (S. 80), Säfte „nach dem
+4. Monat“ (S. 206). Das stimmt. **Kuvertüre berichtigt:** Das Buch S. 252 nennt 35 % Kakaobutter und 17,5 %
+fettfreie Kakaotrockenmasse. Vorgeschrieben sind 35 % Kakaotrockenmasse insgesamt, davon 31 % Kakaobutter und
+2,5 % fettfreie Kakaotrockenmasse (EU-Richtlinie 2000/36/EG Anhang I, deutsche Kakaoverordnung Anlage 1). Die
+österreichische Schokoladeverordnung ließ sich nicht öffnen. Quiz 62, 75 und Karte 94 geändert.
 
 **22.12. – Textilien geprüft (11 Zeilen „bitte prüfen“ zu den Flächengebilden):** Belegt mit Wikipedia
 (Maschenware, Gewirke, Gewebe, Vliesstoff), unternehmerweb.at (Grundbindungen), Lehrmaterial Textiltechnik Hessen
@@ -143,14 +151,14 @@ Benedikt sieht das Quiz online durch**, dann Format, Effekte und selbst korrigie
 | Käse | `kaese.csv` | 85 (10 OA) | 16 = Katalog W2 II. LG | Katalog W2 | S. 100–113 |
 | Fleisch & Rindfleisch | `fleisch-rindfleisch.csv` | 89 (8 OA) | 12 = Katalog W4 II. LG | Katalog W4 | S. 118–133, AMA-Broschüre |
 | Verkaufsgespräch, CI & Verpackung | `verkauf-marketing.csv` | 51 | 18 | Katalog W4 Teil 1 | kein Buch |
-| Feinkost, Fertigkost & Zusatzverkauf | `feinkost-zusatzverkauf.csv` | 77 | 12 = Katalog W5 II. LG | Katalog W5 | S. 148, 150 |
+| Feinkost, Fertigkost & Zusatzverkauf | `feinkost-zusatzverkauf.csv` | 83 (6 OA) | 12 = Katalog W5 II. LG | Katalog W5 | S. 148, 150 |
 | Eier | `eier.csv` | 54 (7 OA) | 12 = Katalog W6 II. LG | Katalog W6 | S. 114–117 |
-| Fische, Krusten- & Weichtiere | `fische.csv` | 73 | 40 = Katalog W6 Teil 1 und 2 II. LG | Katalog W6 Teil 1 und 2 | S. 153–159 |
-| Inventurdifferenzen | `inventurdifferenzen.csv` | 24 | 4 | – (kein Warenkunde) | IB laut Terminal S. 88 |
+| Fische, Krusten- & Weichtiere | `fische.csv` | 79 (6 OA) | 40 = Katalog W6 Teil 1 und 2 II. LG | Katalog W6 Teil 1 und 2 | S. 153–159 |
+| Inventurdifferenzen | `inventurdifferenzen.csv` | 28 (4 OA) | 4 | – (kein Warenkunde) | IB laut Terminal S. 88 |
 | Speisefette & Speiseöle | `speisefette-oele.csv` | 73 | 15 | Entwurf (15) | S. 166–172 |
 | Kakao & Schokolade | `kakao-schokolade.csv` | 77 | 20 | LAP-Fragen W7 (20) | S. 248–252 |
 | Diätetische Lebensmittel | `diaetetische-lebensmittel.csv` | 62 | 13 | Entwurf (13) | S. 32, 79, 80 |
-| Biowaren | `biowaren.csv` | 42 | 12 | Entwurf (12) | S. 35 |
+| Biowaren | `biowaren.csv` | 41 (5 OA) | 5 | Entwurf (12) | S. 35 |
 | Kindernährmittel | `kindernaehrmittel.csv` | 42 | 13 | Entwurf (13) | S. 205–206 |
 | Beratungsfälle | `beratungsfaelle.csv` | 27 | 3 | – (themenübergreifend) | – |
 | Textilien (Non-Food) | `textilien.csv` | 42 | 15 | Entwurf (15) | kein Buch, IB W9 |

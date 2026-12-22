@@ -39,8 +39,9 @@ themen.forEach(function (t) {
       });
     });
     if (t.probe) {
-      test(t.titel + ': „probe“ hat 20 Fragen, und in der Mischung sind genug davon', function () {
+      test(t.titel + ': „probe“ hat 20 Fragen, mindestens 5 offene, und in der Mischung sind genug davon', function () {
         var summe = 0;
+        var offen = 0;
         t.probe.verteilung.forEach(function (v) {
           assert.ok(t.mix.indexOf(v.datei) >= 0, v.datei + ' steht in „probe“, aber nicht in „mix“');
           summe += v.anzahl;
@@ -54,8 +55,12 @@ themen.forEach(function (t) {
               (!v.nur || v.nur.indexOf(f.thema) >= 0) && (!v.ohne || v.ohne.indexOf(f.thema) < 0);
           });
           assert.ok(da.length >= 3 * v.anzahl, v.datei + ': nur ' + da.length + ' Fragen für ' + v.anzahl + ' Plätze');
+          offen += v.offen || 0;
+          var oa = da.filter(function (f) { return f.typ === 'OA'; }).length;
+          assert.ok(oa >= 3 * (v.offen || 0), v.datei + ': nur ' + oa + ' offene Fragen für ' + v.offen + ' Plätze');
         });
         assert.strictEqual(summe, 20);
+        assert.ok(offen >= 5, 'nur ' + offen + ' offene Fragen');
       });
     }
     if (t.auswahl) {

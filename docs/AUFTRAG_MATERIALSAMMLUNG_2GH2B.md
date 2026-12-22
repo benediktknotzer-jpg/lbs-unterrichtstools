@@ -152,7 +152,7 @@ Kleinigkeiten, die das Quiz schon richtig hat: „Meistgekaufter Konsumfisch“,
 ## J · Nachtrag 22.12.2026: Katalog-Lösung Kindernährmittel W9 (bis Mi 20.01.)
 
 Frage 10 sagt bei Säften, Früchten und Gemüse „ab dem 4. Monat“, Frage 5 lässt Beikost erst „ab dem 5.
-Lebensmonat (17. Lebenswoche)“ zu. Das Infoblatt W8 sagt „nach dem 4. Monat“, das passt zusammen. Vorschlag:
+Lebensmonat (17. Lebenswoche)“ zu. Das Infoblatt W8 und das Buch S. 206 (nachgelesen 22.12.) sagen „nach dem 4. Monat“. Darum:
 Frage 10 auf „nach dem 4. Monat“ ändern. Die Quiz-Karte steht schon so.
 
 ## K · Nachtrag 22.12.2026: Infoblatt Textile Rohstoffe und Flächengebilde (bis Di 26.01.)
@@ -161,3 +161,10 @@ Frage 10 auf „nach dem 4. Monat“ ändern. Die Quiz-Karte steht schon so.
   entstehen die Maschen einer Reihe nacheinander, beim Gewirk viele auf einmal.
 - „laufmaschensicherer“ ist nur für Kettenwirkware belegt, „lässt sich aufribbeln“ als Unterschied gar nicht.
 - Leinwandbindung „einfachste und festeste“: „einfachste“ ist belegt, „festeste“ nicht.
+
+## L · Nachtrag 22.12.2026: Katalog-Lösung Kakao, Frage 17 Kuvertüre (bis Di 12.01.)
+
+Die Lösung und das Buch S. 252 nennen 35 % Kakaobutter und 17,5 % fettfreie Kakaotrockenmasse. Vorgeschrieben
+sind **mindestens 35 % Kakaotrockenmasse insgesamt, davon mindestens 31 % Kakaobutter und 2,5 % fettfreie
+Kakaotrockenmasse** (EU-Richtlinie 2000/36/EG Anhang I, deutsche Kakaoverordnung Anlage 1). Bitte die Lösung und,
+falls dort genannt, das Infoblatt Kakao ändern. Das Quiz steht schon so.

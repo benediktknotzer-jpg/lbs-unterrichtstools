@@ -471,17 +471,24 @@
   function baueProben() {
     return themen.filter(function (t) { return t.mix && t.probe && t.fragen.length; }).map(function (t) {
       var gesamt = t.probe.verteilung.reduce(function (n, v) { return n + v.anzahl; }, 0);
+      var offen = t.probe.verteilung.reduce(function (n, v) { return n + (v.offen || 0); }, 0);
       return {
         titel: t.probe.titel, fest: 'probe', mix: [], fehler: [], hinweise: [], fragen: t.fragen,
-        info: gesamt + ' Fragen mit Note aus allen Themen der Schularbeit',
+        info: gesamt + ' Fragen mit Note aus allen Themen der Schularbeit, ' + offen + ' davon zum Selberschreiben',
         details: 'Das ist eine Übung und nicht die Schularbeit: Dort schreiben Sie auch ganze Sätze. ' +
           'Lernen Sie den Stoff, nicht die Fragen',
         ziehe: function (art) {
           return t.probe.verteilung.reduce(function (a, v) {
-            return a.concat(ziehe(poolFuer(t.fragen, art).filter(function (f) {
+            var pool = poolFuer(t.fragen, art).filter(function (f) {
               return f.datei === v.datei && a.indexOf(f) < 0 &&
                 (!v.nur || v.nur.indexOf(f.unterthema) >= 0) && (!v.ohne || v.ohne.indexOf(f.unterthema) < 0);
-            }), v.anzahl));
+            });
+            // „offen“: genau so viele Fragen zum Selberschreiben. Am Smartboard gibt es keine, dann nur geschlossene.
+            var offene = ziehe(pool.filter(function (f) { return f.typ === 'OA'; }), v.offen || 0);
+            var uebrige = pool.filter(function (f) {
+              return f.typ !== 'OA' && !offene.some(function (o) { return o.frage === f.frage; });
+            });
+            return a.concat(offene, ziehe(uebrige, v.anzahl - offene.length));
           }, []);
         }
       };
