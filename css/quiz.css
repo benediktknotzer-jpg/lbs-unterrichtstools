@@ -782,6 +782,14 @@ span.feld.luecke.ist-falsch strong {
   border-left: 6px solid var(--knb-blau);
 }
 
+/* Rückblick und Schularbeits-Probe: fertig zusammengestellt, darum ganz oben und hervorgehoben */
+.thema-karte.fest {
+  border: 2px solid var(--knb-blau);
+}
+.thema-karte.fest .thema-knopf {
+  background: #E7EFF7;
+}
+
 /* ---------- Auswertung nach Unterthemen ---------- */
 
 .unterthemen td:nth-child(2),

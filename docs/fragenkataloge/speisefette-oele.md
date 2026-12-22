@@ -4,12 +4,11 @@
 
 > **Entwurf, DOCX entsteht in einer Sitzung in der Materialsammlung.** Erstellt 25.10.2026 für das Quiz
 > (`daten/speisefette-oele.csv`). Woche 7, 2GH1b. In der Materialsammlung gibt es zu diesem Thema keinen
-> FRAGEN-Katalog. Speisefette und Öle waren Stoff der SA2 (Aufgabe 5 a, 6 Punkte: die vier
-> Güteklassen bei Olivenöl).
+> FRAGEN-Katalog. Speisefette und Öle waren Stoff der SA2.
 
 **Grundlage:** IB Speisefette und Öle W7 (Hauptteil mit Mini-Fragen, „Aus der Praxis“, Merksatz,
 Quick-Check, „Zum Nachschlagen“), PRÄ Speisefette und Öle W7, LB W7 Aufgaben 1–3 (Aufgabe 4 ist
-Betriebsbezug ohne feste Lösung), SA2 Aufgabe 5 a, Wiederholungsblatt SA2 Aufgabe 4 a–c,
+Betriebsbezug ohne feste Lösung), SA2, Wiederholungsblatt SA2,
 Quiz-Duell SA-Wiederholung W8 (Runde 1, Frage 6), Stationskarten W8 (Station 3 c).
 
 **Buch:** Warenkunde Lebens- und Genussmittel (Westermann), Fette und Öle S. 166–172, geprüft am

@@ -9,7 +9,7 @@
 
 **Grundlage:** IB Fleisch W4 und IB Rindfleisch W4 (Hauptteil, Quick-Check), LB Fleisch W4
 Aufgaben 1–2, LB Rindfleisch W4 Aufgaben 1–2, Frageblatt AMA-Broschüre W4 mit Lösung, Fragenkatalog
-W4 Teil 2 Nr. 18–27, SA1 Aufgabe 6 a–j, Wiederholung W4 Aufgabe 7, Quiz-SA-Wiederholung W4,
+W4 Teil 2 Nr. 18–27, SA1, Wiederholung W4 Aufgabe 7, Quiz-SA-Wiederholung W4,
 Stationskarten W4 Stationen 4 und 5.
 
 **Buch:** Warenkunde Lebens- und Genussmittel (Westermann), Kapitel Fleisch: S. 118–119

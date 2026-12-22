@@ -21,7 +21,6 @@ keine Quizfrage nennt den Karpfen mager. Karteikarten Fische nach 2b: Frist blei
 | `fische.csv` Nr. 47 (ZU Kaviarsorten) | „Sevruga = Vom **Schörg**“ · „Keta-Kaviar = Rogen des **Lachses**“ | „Sevruga = Vom **Scherg** (Sternhausen)“ · „Keta-Kaviar = Rogen des **Keta-Lachses**“ | „Schörg“ gibt es nicht (Buch S. 158 und Lebensmittelbuch: Scherg). Keta-Kaviar kommt nur vom Keta-Lachs. |
 | `fische.csv` Nr. 78 (OF Kaviararten) | „Sevruga vom **Schörg**“ · „Keta-Kaviar, Rogen des **Lachses**“ | „Sevruga vom **Scherg** (Sternhausen)“ · „Keta-Kaviar, Rogen des **Keta-Lachses**“ | wie oben |
 | Karteikarten Fische (kommen bis 08.01.) | – | Wortlaut der Katalog-Lösungen Teil 1 und 2, siehe 2b | Fettgehalt, Konserven, Kaviar geändert |
-| Mischquiz zur 2. SA | – | SA2 Aufgabe 3a fragt jetzt **Seelachs** statt Karpfen | siehe 2c |
 
 **Stimmt schon, nichts zu tun:** `fische.csv` Nr. 45 und 77 („Echter Kaviar ist der gesalzene
 Rogen des Störs“), Nr. 48 (nordischer Kaviar vom Seehasen), Nr. 66 (Fettgehalt dreistufig).
@@ -70,11 +69,8 @@ Der Vorschlag aus dem Auftrag („Keta-Kaviar vom Lachs als Ersatz“) wurde so 
 übernommen: Lebensmittelbuch und Leitsätze sprechen von Rogen, der mit der Fischart bezeichnet
 wird, nicht von Ersatz.
 
-### 2c. SA2 Aufgabe 3a
-`…/Woche_09_18-01_bis_22-01/13_SA2_FP_W9.docx` und `14_SA2_Lösung_FP_W9.docx`
-
-Magerfisch oder Fettfisch: Hering Fettfisch · Dorsch Magerfisch · Makrele Fettfisch ·
-**Seelachs Magerfisch** (vorher Karpfen). 4 Punkte, unverändert.
+### 2c. Schularbeit
+Geändert. Einzelheiten nur in der Materialsammlung.
 
 ## 3. Sonst geändert (betrifft das Quiz nicht direkt)
 
@@ -165,11 +161,8 @@ am Smartboard läuft es ab 0 Uhr des Tages.
   entscheidet). Mi 16.12. ist wieder normal (Rückgabe SA1, Fische).
 - **1. Schularbeit Mo 14.12.** neu gebaut (`Woche_06_14-12_bis_18-12/13_SA1_FP_W6.docx`, Lösung
   `14_SA1_Lösung_FP_W6.docx`, Stoffbekanntgabe `00_Stoffbekanntgabe_1_SA_FP_II.md`). Neu Stoff:
-  **Reklamation und Umtausch** (W3 Di, 8 P) und **Lehrausgang Vöslauer** (6 P). Gewichtung jetzt
-  Verkaufsgespräch 12 · CI 8 · Reklamation 8 · Milch 18 · Käse 18 · Verpackung/Recycling 10 ·
-  Lehrausgang 6 · Fleisch 20. Nicht mehr in der SA: Bestandteile des Corporate Design, Abrechnung
-  der Rohmilch, H-Milch, Reifung Hart-/Weichkäse, Milchsorten für Käse, Definition Fleisch — als
-  Katalogstoff bleiben sie im Quiz, sie sind nur nicht mehr SA-Aufgabe.
+  **Reklamation und Umtausch** (W3 Di) und **Lehrausgang Vöslauer**. Aufgaben und
+  Punkte stehen nur in der Materialsammlung.
 
 ### 6b. Was das Quiz bis Mi 02.12. braucht
 
@@ -192,4 +185,4 @@ Antworten, die Reihenfolge der Fragen in Kartenstapeln aber nicht immer.
 jetzt die vier Aufgaben nach Fachkonvention 10 und Katalog W4 Teil 1 Nr. 13: Schutzaufgabe · Lageraufgabe
 (Lagern und Transportieren) · Informationsaufgabe · Verkaufsaufgabe (Terminal Kap. 18.3, S. 100–101).
 Neu Nr. 80 (ZU, Beispiel → Aufgabe) mit eigenen Beispielen (Eierschachtel, Gitterboxen, Etikett,
-Geschenkverpackung), keines aus SA1 Aufgabe 6a. Die alte Form kommt in keiner Quizdatei mehr vor.
+Geschenkverpackung). Die alte Form kommt in keiner Quizdatei mehr vor.

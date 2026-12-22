@@ -7,8 +7,8 @@
 > keinen FRAGEN-Katalog.
 
 **Grundlage:** IB Feinkost und Fertigkost W5 (Hauptteil, Quick-Check, Mini-Fragen), LB Feinkost W5
-Aufgaben 1–4, IB und LB Zusatzverkauf W5, Expertengruppen E/Z/X W5, SA2 Aufgabe 1 a–c,
-Wiederholungsblatt SA2 Aufgabe 1, Stationskarten W8 Station 1, Quiz-SA-Wiederholung W8 Runde 2.
+Aufgaben 1–4, IB und LB Zusatzverkauf W5, Expertengruppen E/Z/X W5, SA2,
+Wiederholungsblatt SA2, Stationskarten W8 Station 1, Quiz-SA-Wiederholung W8 Runde 2.
 
 **Buch:** Warenkunde Lebens- und Genussmittel (Westermann), Kapitel „Schinken, Geselchtes, Speck,
 Pasteten“: S. 148 (Schinkenhandelsbezeichnungen) und S. 150 (Pasteten, Fleischkonserven), geprüft

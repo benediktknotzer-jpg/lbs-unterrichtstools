@@ -75,7 +75,7 @@ Quizfragen jetzt: **85** · bleiben: **38** · gestrichen werden: **47** · Kart
 | 26 | MC | Käsegruppen | Welcher Käse ist ein Frischkäse? | FRAGEN Käse W2 Nr. 14 |
 | 28 | RF | Käsegruppen | Weichkäse reift in der Regel länger als Hartkäse. | FRAGEN Käse W2 Nr. 6 |
 | 29 | MC | Käsegruppen | Nach welchem Merkmal werden Käse vor allem in Gruppen (Hart-, Schnitt-, Weich-, Frischkäse… | Woche 2 |
-| 32 | RF | Fettgehalt | Ein Käse mit 45 % F.i.T. enthält tatsächlich 45 % Fett. | SA1 FP W5 Aufgabe 4b / IB Käse W2 |
+| 32 | RF | Fettgehalt | Ein Käse mit 45 % F.i.T. enthält tatsächlich 45 % Fett. | SA1 FP W5 / IB Käse W2 |
 | 33 | ZU | Fettgehalt | Ordnen Sie die Fettstufe dem F.i.T.-Wert zu. | FRAGEN Käse W2 Nr. 10 |
 | 35 | MC | Fettgehalt | Ein Gouda hat 48 % F.i.T. und rund 50 % Trockenmasse. Wie viel Fett hat er absolut? Rechne… | FRAGEN Käse W2 Nr. 12 (Faustformel) |
 | 37 | MC | Fettgehalt | Eine Kundin achtet auf die Kalorien. Welche Angabe hilft ihr beim Käsekauf am meisten? | SA1 FOOD |

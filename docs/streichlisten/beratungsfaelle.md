@@ -11,7 +11,7 @@ Quick-Check vor. Diese Fragen stehen hier nicht, sie bleiben.
 **Buchprüfung:** Themenübergreifend, Fälle aus den Infoblättern („Aus der Praxis“), Lösungsblättern und Schularbeiten der 2GH1b. Die Fachinhalte sind bei den einzelnen Themen am Buch geprüft.
 
 - Alle 27 Quizfragen stammen aus Unterlagen der 2GH1b. Nichts ist zu streichen.
-- Kern: SA1 (Nr. 1, 2, 4, 26), SA2 Aufgabe 8 (Nr. 19–21), LB-Aufgaben (Nr. 10, 12, 14–16, 18, 23). Die übrigen Fälle stammen aus „Aus der Praxis“ der Infoblätter und bleiben als Grenzfälle.
+- Kern: SA1, SA2, LB-Aufgaben (Nr. 10, 12, 14–16, 18, 23). Die übrigen Fälle stammen aus „Aus der Praxis“ der Infoblätter und bleiben als Grenzfälle.
 
 **So geht die Durchsicht:** Alles auf dieser Liste wird gestrichen. Nennen Sie nur die Nummern, die
 **bleiben** sollen, z. B. „behalten: 44, 57“. Die Karteikarten bleiben alle.

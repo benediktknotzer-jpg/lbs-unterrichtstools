@@ -4,11 +4,11 @@
 
 > **Entwurf, DOCX entsteht in einer Sitzung in der Materialsammlung.** Erstellt 25.10.2026 für das Quiz
 > (`daten/fische.csv`). Woche 6, 2GH1b. In der Materialsammlung gibt es zu diesem Thema keinen
-> FRAGEN-Katalog. Fisch, Krusten- und Weichtiere waren Stoff der SA2 (Aufgabe 3, 15 Punkte).
+> FRAGEN-Katalog. Fisch, Krusten- und Weichtiere waren Stoff der SA2.
 
 **Grundlage:** IB Fische W6 (Hauptteil, Quick-Check, „Aus der Praxis“, Merksatz), LB Fische W6
 Aufgaben 1–3, LAP-Fragen Fische Teil 1 und 2 mit Lösung (im Unterricht ausgearbeitet), Fragen
-mündliche Wiederholung W6 (Nr. 1–20), SA2 Aufgabe 3 a–c, Wiederholungsblatt SA2 Aufgabe 2 c, d, f,
+mündliche Wiederholung W6 (Nr. 1–20), SA2, Wiederholungsblatt SA2, d, f,
 Quiz und Stationskarten SA-Wiederholung W8.
 
 **Buch:** Warenkunde Lebens- und Genussmittel (Westermann), Fisch S. 153–160, Krusten- und

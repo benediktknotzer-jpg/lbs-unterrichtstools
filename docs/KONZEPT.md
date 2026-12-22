@@ -7,6 +7,13 @@ Stand: 22. Dezember 2026 · für Benedikt Knotzer (knb)
 Übergabe für einen neuen Chat (`/uebergabe` liest diesen Abschnitt und „Offene Punkte“).
 Bei jedem Commit aktualisieren.
 
+**22.12. – Rückblick und Schularbeits-Probe gebaut (Auftrag Benedikt):** Rückblick = 5 Fragen zum
+Stundeneinstieg aus den Freigabe-Daten (2 letzter Tag, 2 Tag davor, 1 ältere), ohne Note. Probe zur 2.
+Schularbeit = 20 Fragen aus allen Themen, erscheint mit dem Mischquiz am Mi 13.01. **Benedikt 22.12.:** Die
+Probe darf die Schularbeit nicht verraten, ähnliche Fragen ja, dieselben nein. Schularbeitsaufgaben und Punkte
+wurden aus den Notizen hier entfernt. Vorschau für die
+Lehrkraft mit `&datum=JJJJ-MM-TT`. Für den III. LG: Probe zur 1. SA in `themen.json` ergänzen.
+
 **22.12. – Durchsicht mit Opus 5.6:** Drei Freigaben an das Wochengerüst angeglichen: Inventur Sa 09.01.
 (statt 11.01.), „Wiederholung zur 2. Schularbeit“ Mi 13.01. (statt 18.01., ein Tag vor der SA),
 Kindernährmittel Mi 20.01. (statt 18.01.). In Mischungen kommt eine Multiple-Choice-Frage, die in zwei
@@ -25,7 +32,7 @@ Fleisch 74, Milch 66, Käse 71; Karteikarten unverändert. Mischquiz SA1 ohne da
 und Karte 63 auf Schutzaufgabe · Lageraufgabe (Lagern und Transportieren) · Informationsaufgabe ·
 Verkaufsaufgabe (Terminal Kap. 18.3, S. 100–101, Katalog W4 Teil 1 Nr. 13); die alte Form „Schützen ·
 Transportieren und lagern · Informieren und werben · Portionieren“ kommt in der App nicht mehr vor. Neu
-ZU 80 (Beispiel → Aufgabe, andere Beispiele als SA1 Aufgabe 6a).
+ZU 80 (Beispiel → Aufgabe).
 
 **29.11. – Check vor W4:** Freigaben passen zum Wochengerüst (Fleisch Mo 30.11., Mischquiz SA1 Mi 02.12.,
 Feinkost Mo 14.12. nach der SA1), Fleisch-Karten stimmen 1 : 1 mit der Katalog-Lösung W4, Mischquiz SA1
@@ -69,8 +76,7 @@ und VO (EG) 1924/2006, beide selbst geprüft. Das Buch S. 100 („25 % F. i. T. 
 Wortlaut der Katalog-Lösung 16), 111 (OA), 81 (LMIV statt „Verbraucherinformationsverordnung“).
 
 **13.11. – Rückmeldung der Materialsammlung nachgezogen:** Die Materialsammlung hat den Auftrag
-vom 12.11. abgearbeitet (`docs/RUECKMELDUNG_MATERIALSAMMLUNG_2GH2B.md`, u. a. SA2 Aufgabe 3a jetzt
-Seelachs statt Karpfen). Im Quiz geändert: Fleisch Karte 4 (83) im neuen Wortlaut, Fische 47 und 78
+vom 12.11. abgearbeitet (`docs/RUECKMELDUNG_MATERIALSAMMLUNG_2GH2B.md`). Im Quiz geändert: Fleisch Karte 4 (83) im neuen Wortlaut, Fische 47 und 78
 „Scherg (Sternhausen)“ statt „Schörg“ und „Keta-Lachs“ statt „Lachs“, Erklärung 45 nach
 Lebensmittelbuch B 35. Für die Fisch-Karten bis 11.12. gilt der neue Wortlaut der Katalog-Lösungen
 (Rückmeldung 2b, auch „Deutscher Kaviar aus Seehasenrogen“). Offen in der Materialsammlung nur noch
@@ -80,8 +86,7 @@ die Bio-Kontrollnummer (bis 13.01.).
 ist jetzt der Umsetzungsplan mit Fristen. Kern: Karteikarten = Fragenkatalog II. LG 1 : 1 (28 Karten
 fallen weg), Quizfragen aus Buch/IB bleiben, Mischquiz nur SA-Stoff (App-Änderung), AMA-Zahlen nur
 mit zweiter Quelle, OA auf Fleisch, Eier, Fette, Kakao, Diät, Textilien mit zwei Quellen prüfen.
-Milch-Durchsicht: passt (10.11. am Buch geprüft, a5ac0ca). **Neu gefunden:** SA2 II. LG Aufgabe 3a
-erwartet Karpfen = Magerfisch – die Materialsammlung ersetzt den Karpfen. **12.11. umgesetzt:** Käse (3 Fragen zum
+Milch-Durchsicht: passt (10.11. am Buch geprüft, a5ac0ca). **12.11. umgesetzt:** Käse (3 Fragen zum
 Verkostungsblatt und Karte 103 raus, 16 Karten im Wortlaut des Fragenkatalogs W2, u. a. LMIV statt
 „Verbraucherinformationsverordnung“), Milch MC 74 („nicht laktosefrei“), Entwürfe als überholt
 markiert, Zugang mit Code lokal bei 360 px geprüft. Das Quiz kommt **Mo 16.11.** zum ersten Mal mit
@@ -206,8 +211,6 @@ Feinkost-Unterthemen vereinheitlicht. Käse: Umrechnungsfaktoren (0,7/0,6/0,5/0,
 zum Buch noch zum AA (0,6/0,5/0,4/0,3) – ersetzt durch die Faustformel F. i. T. × Trockenmasse
 ÷ 100 und die Buchwerte (Emmentaler 45 % F. i. T. = 31 % Fett); neu: Fettstufen, „leicht“,
 Pflichtangaben, Reifezeiten, Reifung außen/innen, Milch je kg, Schafmilchkäse 50 %.
-SA2-Abdeckung: alles außer dem Beratungsfall (Aufgabe 8, 14 P) hat ein Quiz-Thema; der
-Beratungsfall ist über Diät Nr. 56–61 teilweise abgedeckt.
 
 **Benedikt 15.10.:** Unterlagen von Kolleginnen, Kollegen und Rektorin sind zulässige Quelle.
 Bei Widerspruch gilt das aktuelle eigene Infoblatt (z. B. Olivenöl: vier Güteklassen).

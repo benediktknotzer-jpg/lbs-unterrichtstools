@@ -17,7 +17,19 @@
       "biowaren.csv": { "ohne": ["Kontrollnummer"] },
       "beratungsfaelle.csv": { "nur": ["Feinkost", "Eier", "Fische", "Speisefette", "Kakao und Schokolade",
                                        "Diätetische Lebensmittel", "Biowaren"] }
-    } },
+    },
+    "probe": { "titel": "Probe zur 2. Schularbeit", "verteilung": [
+      { "datei": "feinkost-zusatzverkauf.csv", "anzahl": 2, "ohne": ["Ergänzung, Zusatz, Ersatz", "Verkaufen im Großhandel"] },
+      { "datei": "feinkost-zusatzverkauf.csv", "anzahl": 1, "nur": ["Ergänzung, Zusatz, Ersatz", "Verkaufen im Großhandel"] },
+      { "datei": "eier.csv", "anzahl": 3 },
+      { "datei": "fische.csv", "anzahl": 3 },
+      { "datei": "inventurdifferenzen.csv", "anzahl": 2 },
+      { "datei": "speisefette-oele.csv", "anzahl": 2 },
+      { "datei": "kakao-schokolade.csv", "anzahl": 1 },
+      { "datei": "diaetetische-lebensmittel.csv", "anzahl": 3 },
+      { "datei": "biowaren.csv", "anzahl": 2 },
+      { "datei": "beratungsfaelle.csv", "anzahl": 1 }
+    ] } },
   { "titel": "Milch & Milchprodukte", "datei": "milch-milchprodukte.csv", "klassen": ["2"] },
   { "titel": "Käse", "datei": "kaese.csv", "klassen": ["2"] },
   { "titel": "Fleisch & Rindfleisch", "datei": "fleisch-rindfleisch.csv", "klassen": ["2"] },
@@ -31,7 +43,7 @@
   { "titel": "Diätetische Lebensmittel", "datei": "diaetetische-lebensmittel.csv", "klassen": ["2"] },
   { "titel": "Biowaren", "datei": "biowaren.csv", "klassen": ["2"] },
   { "titel": "Kindernährmittel", "datei": "kindernaehrmittel.csv", "klassen": ["2"] },
-  { "titel": "Beratungsfälle", "datei": "beratungsfaelle.csv", "klassen": ["2"] },
+  { "titel": "Beratungsfälle", "datei": "beratungsfaelle.csv", "klassen": ["2"], "rueckblick": false },
   { "titel": "Textilien (Non-Food)", "datei": "textilien.csv", "klassen": ["2"] },
   { "titel": "Spielzeug & Prüfsiegel (Non-Food)", "datei": "spielzeug.csv", "klassen": ["2"] },
   { "titel": "Zeichen- und Malbedarf (Non-Food)", "datei": "zeichen-malbedarf.csv", "klassen": ["2"] }

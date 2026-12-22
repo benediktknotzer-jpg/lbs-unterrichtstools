@@ -18,7 +18,7 @@ Zeilen werden abgehakt (✔ mit Datum).
 | 6 | Fleisch, Zahlen nur aus der AMA-Broschüre | **Zweite unabhängige Quelle, sonst streichen** (Regel 09.11. ohne Ausnahme). |
 | 7 | Fleisch, Teilstücke 65–71, 80 und Garstufen 72 | **Bleiben im Thema Fleisch, nicht im Mischquiz.** |
 | 8 | Mischquiz | **Nur SA-Stoff**, über eine Unterthemen-Liste je SA in `themen.json` (App-Änderung). Beratungsfälle nach SA aufteilen. |
-| 9 | Karpfen/Rotbarsch in der SA2 | **Eindeutigen Fisch nehmen:** Die Sitzung in der Materialsammlung korrigiert die Katalog-Lösung Fische Teil 1 Frage 3 (mittelfett, Buch S. 154) und ersetzt in SA2 Aufgabe 3a den Karpfen durch einen eindeutigen Fisch (z. B. Dorsch mager, Hering fett). Teil 2 Frage 14: über 100 °C. |
+| 9 | Karpfen und Rotbarsch | Die Sitzung in der Materialsammlung korrigiert die Katalog-Lösung Fische Teil 1 Frage 3 (mittelfett, Buch S. 154). Teil 2 Frage 14: über 100 °C. |
 | 10 | Fische, 8 Katalogfragen ohne Quizfrage | **Je Frage Karteikarte und mindestens eine Quizfrage**, am Buch S. 153–165 geprüft. Wortlaut-Abweichungen (Hering-Handelsbezeichnungen, Kaviar): Buch gilt, Abweichung an die Materialsammlung melden. |
 | 11 | Feinkost, Film-Fragen und „Verkaufen im Großhandel“ | **Bleiben im Thema**; ins Mischquiz zur 2. SA nur, was die Stoffbekanntgabe nennt. |
 | 12 | Bio-Kontrollnummer | **Auf 2 Fragen kürzen** (wozu, wo), raus aus dem Mischquiz, nach der Entscheidung in der Materialsammlung (bis 13.01.) angleichen. |
@@ -59,5 +59,5 @@ Claude schreibt nicht in der Materialsammlung. Sammelliste auch in `docs/LEHRGAN
 |---|---|
 | **Fr 27.11.** (Druck W4) | Fleisch: Katalog-Lösung Frage 6 und AMA-Frageblatt-Lösung, TK-Lagerdauer nach Buch S. 124 |
 | Fr 04.12. | Feinkost: San Daniele mindestens 400 Tage (falls im IB) |
-| Fr 11.12. | Fische: IB und Katalog-Lösung Teil 1 Frage 3 (Rotbarsch, Karpfen mittelfett), Teil 2 Frage 14 (über 100 °C); **SA2 Aufgabe 3a und Lösung: Karpfen durch eindeutigen Fisch ersetzen** |
+| Fr 11.12. | Fische: IB und Katalog-Lösung Teil 1 Frage 3 (Rotbarsch, Karpfen mittelfett), Teil 2 Frage 14 (über 100 °C) |
 | ✔ 10.11. | Milch: A2-Milch, Buttermilch, PRÄ-Notizen (Auftrag geschickt) |

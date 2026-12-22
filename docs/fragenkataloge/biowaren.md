@@ -7,7 +7,7 @@
 > FRAGEN-Katalog.
 
 **Grundlage:** IB „Biowaren: Kennzeichnung, Gütesiegel und Beratung“ W8 (Hauptteil, Quick-Check,
-„Aus der Praxis“), LB Biowaren W8 Aufgaben 1–4, SA2 Aufgabe 7 (a–c), Wiederholungsblatt SA2.
+„Aus der Praxis“), LB Biowaren W8 Aufgaben 1–4, SA2, Wiederholungsblatt SA2.
 
 **Buch:** Warenkunde Lebens- und Genussmittel (Westermann), „Bio- bzw. Öko-Lebensmittel“ und
 „Kennzeichnung österreichischer Bioprodukte“ S. 35, geprüft am 25.10.2026 in digi4school. Alle

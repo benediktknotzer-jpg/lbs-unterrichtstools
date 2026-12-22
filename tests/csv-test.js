@@ -38,6 +38,26 @@ themen.forEach(function (t) {
         assert.ok(themen.some(function (x) { return x.datei === datei; }), datei + ' fehlt in themen.json');
       });
     });
+    if (t.probe) {
+      test(t.titel + ': „probe“ hat 20 Fragen, und in der Mischung sind genug davon', function () {
+        var summe = 0;
+        t.probe.verteilung.forEach(function (v) {
+          assert.ok(t.mix.indexOf(v.datei) >= 0, v.datei + ' steht in „probe“, aber nicht in „mix“');
+          summe += v.anzahl;
+          var fragen = Q.ladeFragen(fs.readFileSync(path.join(daten, v.datei), 'utf8')).fragen;
+          var w = (t.auswahl || {})[v.datei] || {};
+          (v.nur || []).concat(v.ohne || []).forEach(function (x) {
+            assert.ok(fragen.some(function (f) { return f.thema === x; }), v.datei + ': „' + x + '“ gibt es nicht');
+          });
+          var da = fragen.filter(function (f) {
+            return f.typ !== 'OF' && (!w.nur || w.nur.indexOf(f.thema) >= 0) && (!w.ohne || w.ohne.indexOf(f.thema) < 0) &&
+              (!v.nur || v.nur.indexOf(f.thema) >= 0) && (!v.ohne || v.ohne.indexOf(f.thema) < 0);
+          });
+          assert.ok(da.length >= 3 * v.anzahl, v.datei + ': nur ' + da.length + ' Fragen für ' + v.anzahl + ' Plätze');
+        });
+        assert.strictEqual(summe, 20);
+      });
+    }
     if (t.auswahl) {
       test(t.titel + ': „auswahl“ nennt nur vorhandene Unterthemen und Nummern', function () {
         Object.keys(t.auswahl).forEach(function (datei) {

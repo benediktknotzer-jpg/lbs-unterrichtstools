@@ -4,10 +4,10 @@
 
 > **Entwurf, DOCX entsteht in einer Sitzung in der Materialsammlung.** Erstellt 25.10.2026 für das Quiz
 > (`daten/eier.csv`). Woche 6, 2GH1b. In der Materialsammlung gibt es zu diesem Thema keinen
-> FRAGEN-Katalog. Eier waren Stoff der SA2 (Aufgabe 2, 16 Punkte).
+> FRAGEN-Katalog. Eier waren Stoff der SA2.
 
 **Grundlage:** IB Eier W6 (Hauptteil, Mini-Fragen, Quick-Check, „Aus der Praxis“, Merksatz),
-LB Eier W6 Aufgaben 1–3, SA2 Aufgabe 2 a–c, Wiederholungsblatt SA2 Aufgabe 2 a, b, e,
+LB Eier W6 Aufgaben 1–3, SA2, Wiederholungsblatt SA2, b, e,
 Quiz-Duell SA-Wiederholung W8 (Runde 1, Fragen 1 und 2), Stationskarten W8 (Station 2 a, b).
 Die alten .doc-Dateien aus dem Turnus 1 (15_AB, 16_LB) ließen sich nicht lesen.
 

@@ -8,6 +8,13 @@ Ein Quiz für Lehrlinge im Lebensmittel-Großhandel (2. Klasse Fachpraktikum), o
 - Themenauswahl, Unterthemen zum An- und Abhaken (z. B. nur AMA, Ernährung und Grundlagen), 5 / 10 / 20 / 30 / 50 / alle Fragen
 - **„Alle Themen gemischt“** steht automatisch oben. Bei allen Mischungen (auch den
   Schularbeits-Wiederholungen) hakt man die Themen an, die drankommen sollen, z. B. nur Milch und Käse
+- **Rückblick** (ganz oben): 5 Fragen zum Einstieg in die Stunde, 2 vom letzten Unterrichtstag, 2 vom Tag
+  davor, 1 ältere. Die App rechnet das aus `freigabe` in `daten/zugaenge.json` aus; das Thema von heute
+  zählt noch nicht. Ohne Note. Ein Thema mit `"rueckblick": false` in `themen.json` kommt nicht vor.
+- **Probe zur Schularbeit:** 20 Fragen mit Note aus allen Themen der Schularbeit (`"probe"` beim
+  Mischquiz in `themen.json`). Erscheint zusammen mit dem Mischquiz.
+- **Vorschau für die Lehrkraft:** `&datum=2027-01-13` hinten an der Adresse zeigt die Seite, wie sie an
+  diesem Tag aussieht
 - Fragen und Antworten werden bei jedem Durchgang gemischt
 - Sofortige Rückmeldung mit richtiger Lösung und Erklärung (Spalte `erklaerung`)
 - Auswertung in Prozent mit Note laut Notenschlüssel der LBS Theresienfeld wie bei der
@@ -147,7 +154,7 @@ Die Spalte `erklaerung` ist freiwillig. Fehlt sie in einer Datei, funktioniert d
 | frage   | Fragetext bzw. Aussage |
 | richtig | richtige Antwort (je nach Typ, siehe unten) |
 | falsch1–falsch3 | falsche Antworten (MC, MM) bzw. zusätzliche Ablenkwörter (LT) |
-| quelle  | nur für Sie – wird im Quiz nicht angezeigt (z. B. „SA1 FOOD“, „AA Milch“, „Lehrbuch S. 45“) |
+| quelle  | nur für Sie – wird im Quiz nicht angezeigt (z. B. „IB Eier W6“, „AA Milch“, „Lehrbuch S. 45“) |
 | erklaerung | freiwillig – erscheint nach dem Beantworten und in der Auswertung. Bei RF die Berichtigung, z. B. „Falsch: Aufgetautes Fleisch darf nicht wieder eingefroren werden.“ |
 
 ### Beispiele für die sechs Fragetypen
@@ -301,6 +308,17 @@ genannten Unterthemen, `"ohne"` lässt sie weg. Eine Zahl statt eines Textes mei
 
 Ältere App-Fassungen übersehen `"auswahl"` einfach und mischen ganze Dateien; es geht also nichts
 kaputt, wenn ein Handy kurz noch die alte Fassung hat.
+
+Mit `"probe"` bekommt eine Mischung eine **Schularbeits-Probe**. `verteilung` nennt je Datei die `anzahl`
+der Fragen, freiwillig mit `"nur"` oder `"ohne"` für Unterthemen; zusammen müssen es 20 sein (prüft
+`tests/csv-test.js`). Gezogen wird nur aus dem Stoff der Mischung:
+
+```json
+"probe": { "titel": "Probe zur 2. Schularbeit", "verteilung": [
+  { "datei": "eier.csv", "anzahl": 3 },
+  { "datei": "feinkost-zusatzverkauf.csv", "anzahl": 1, "nur": ["Ergänzung, Zusatz, Ersatz"] }
+] }
+```
 
 „Alle Themen gemischt“ braucht keinen Eintrag: Die App stellt diese Mischung aus allen Themen der
 Klasse selbst zusammen (blauer Rand). In jeder Mischung wählen die Lehrlinge in den Einstellungen

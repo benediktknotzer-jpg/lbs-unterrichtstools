@@ -39,10 +39,6 @@ Die Fragen im Frageblatt sind nicht nummeriert. Die Nummern unten sind abgezähl
 den Nährstoffsatz wie in A1 Frage 1 ändern. Die anderen elf Antworten stimmen mit Buch und Quiz überein.
 Die Schülerfassung `08_FRAGEN_…` bleibt unverändert.
 
-**A3 · SA1** (`Woche_06…/13_SA1_FP_W6.docx`, Aufgabe 6b): „Fleisch enthält laut AMA-Broschüre rund
-21 % Eiweiß“ = richtig. **Kann bleiben**, weil die Aussage die Broschüre zitiert. Ändern muss man
-dort nichts.
-
 Geprüft und **ohne Änderung**: IB Fleisch, IB Rindfleisch und LB Fleisch W4 enthalten keine der
 strittigen Zahlen. Gemischtes Faschiertes (höchstens 30 % Fett, 20 % nur bei reinem Rinderfaschiertem)
 und „180 Tage Auslauf“ kommen in keiner Unterlage vor; im Quiz sind sie berichtigt bzw. gestrichen.
@@ -68,27 +64,16 @@ erledigt. Die Katalog-Lösung W5 Frage 3 verlangt die Reifezeit von San Daniele 
 | `…/21_Fragen_mündliche_Wiederholung_FP_W6_Fische.docx`, **II. LG und I. LG** | Nr. 2 | „Mager: Dorsch, Rotbarsch, Seelachs, Karpfen“ | wie oben, Rotbarsch und Karpfen zu „mittelfett“ | Buch S. 154 |
 | `…/09_FRAGEN_Lösung_FP_W6_Fische_Teil_2.docx` | Fischdauerkonserven | „Durch Hitzebehandlung über 120 °C haltbar gemacht“ | „über 100 °C“ | **Buch S. 158**. Codex und dt. Leitsätze nennen keine Temperatur. |
 | `…/21_Fragen_mündliche_Wiederholung_FP_W6_Fische.docx`, II. LG und I. LG | Nr. 13 | „Hitzebehandlung über 120 °C“ | „über 100 °C“ | Buch S. 158 |
-| `…/09_FRAGEN_Lösung_FP_W6_Fische_Teil_2.docx` | „Was ist Kaviar?“ | „Kaviar ist der Rogen (Fischeier) von Fischen“ | „Kaviar ist der gesalzene Rogen des Störs; Rogen anderer Fische ist Ersatz und muss anders bezeichnet werden (z. B. Keta-Kaviar vom Lachs)“ – vorher am Buch (Kapitel Fische, S. 153–165) bestätigen | So steht es im IB Fische, Abschnitt 4, und in der SA2-Lösung 3d. Die Katalog-Lösung weicht als einzige ab. |
+| `…/09_FRAGEN_Lösung_FP_W6_Fische_Teil_2.docx` | „Was ist Kaviar?“ | „Kaviar ist der Rogen (Fischeier) von Fischen“ | „Kaviar ist der gesalzene Rogen des Störs; Rogen anderer Fische ist Ersatz und muss anders bezeichnet werden (z. B. Keta-Kaviar vom Lachs)“ – vorher am Buch (Kapitel Fische, S. 153–165) bestätigen | So steht es im IB Fische, Abschnitt 4,. Die Katalog-Lösung weicht als einzige ab. |
 
 Mappe I. LG: Das **IB Fische** (`01_Lehrgang_I_2026-27/FP_Food_2GH1b/Woche_06_05-10_bis_09-10/03_IB_FP_W6_Fische.docx`)
 nennt nur die drei Gruppen, ohne Beispiele und ohne Temperatur. Es ist also nicht falsch. Wenn man
 es ergänzen will, dann mit den Prozentgrenzen aus Buch S. 154. Die Hering-Bezeichnungen
 („Teufelsroller“ in Teil 1, „Matjeshering“ in Teil 2) sind kein Widerspruch, beide bleiben.
 
-## D · SA2 II. LG, vor dem Druck (spätestens zur Stoffbekanntgabe Di 12.01.)
+## D · Schularbeit
 
-`01_Lehrgang_II_2026-27/FP_Food_2GH2b/Woche_09_18-01_bis_22-01/13_SA2_FP_W9.docx` und `14_SA2_Lösung_FP_W9.docx`, **Aufgabe 3a**
-(„Magerfisch oder Fettfisch?“: Hering, Dorsch, Makrele, Karpfen):
-
-- In der Lösung steht „Karpfen Magerfisch“. Nach Buch S. 154 ist der Karpfen **mittelfett**, also
-  gibt es in einer Aufgabe mit nur zwei Spalten keine richtige Antwort.
-- **Entschieden 12.11. (Benedikt):** Den Karpfen durch einen eindeutigen Fisch aus Buch S. 154
-  ersetzen. Vorschlag: **Seelachs (Magerfisch)**. Dann stehen zwei Mager- und zwei Fettfische in der
-  Aufgabe. Die Lösung mitziehen, die Punkte bleiben 4.
-- Den Quellverweis „mündliche Wiederholung Frage 2“ in der Lösung stehen lassen. Er stimmt wieder,
-  sobald C geändert ist.
-- Die anderen Aufgaben der SA2 und die ganze SA1 passen zum Quiz. Gegen das Buch sind sie nicht neu
-  geprüft worden.
+Erledigt. Einzelheiten zu Schularbeiten stehen nur in der Materialsammlung, dieses Repository ist öffentlich.
 
 ## E · Biowaren W8, bis Mi 13.01.
 
@@ -129,7 +114,7 @@ Am 10.11. ging dieser Auftrag schon hinaus. Bitte prüfen, ob er umgesetzt ist:
 
 - **Fette W8, Kaltpressung:** Das IB sagt „ohne Wärmezufuhr“, und das stimmt (Lebensmittelbuch
   B 30, 06/2025). Das Buch S. 167 sagt noch „unter 60 °C“. Im Unterricht kurz als veraltet erwähnen.
-- **Diät W8, Dinkel:** Die SA2-Lösung 6d sagt „maßgeblich ist das Infoblatt“, Dinkel enthält
+- **Diät W8, Dinkel:** Maßgeblich ist das Infoblatt, Dinkel enthält
   Gluten. Das bleibt so, es geht nicht um eine Zahl.
 
 ---
@@ -141,7 +126,7 @@ Am 10.11. ging dieser Auftrag schon hinaus. Bitte prüfen, ob er umgesetzt ist:
 | **Fr 27.11.** | A | Fleisch: Frageblatt-Lösung (Nährstoffe, Umstellung, TK-Monate nach Buch, Temperaturen weg), Katalog-Lösung Frage 4 |
 | **Fr 04.12.** | B | IB Feinkost: San Daniele mindestens 400 Tage |
 | **Fr 11.12.** | C | Fische: Katalog-Lösung Teil 1 und 2, mündliche Wiederholung Nr. 2 und 13 (I. und II. LG), Kaviar |
-| **Di 12.01.** | D | SA2 Aufgabe 3a: Karpfen ersetzen, Lösung mitziehen |
+| erledigt | D | Schularbeit (nur in der Materialsammlung) |
 | **Mi 13.01.** | E | Bio-Kontrollnummer entscheiden, dem Quiz melden |
 | sofort prüfen | F | Milch-Auftrag vom 10.11. erledigt? |
 | laufend | G | Gerüst-Spalte „Quiz“, Meldeweg ans Quiz, SA2-Datum |

@@ -7,7 +7,7 @@
 > keinen FRAGEN-Katalog.
 
 **Grundlage:** IB „Diätetische Lebensmittel“ W8 (Hauptteil, Quick-Check, „Aus der Praxis“), LB Diät
-W8 Aufgaben 1–4, SA2 Aufgabe 6 (a–c) und Aufgabe 8 (Beratungsfall), Wiederholungsblatt SA2.
+W8 Aufgaben 1–4, SA2, Wiederholungsblatt SA2.
 
 **Buch:** Warenkunde Lebens- und Genussmittel (Westermann), S. 32 (Ernährung bei Diabetes,
 Lebensmittelunverträglichkeiten), S. 79 (Zuckeraustauschstoffe), S. 80 (Süßstoffe), geprüft am

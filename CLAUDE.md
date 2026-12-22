@@ -32,6 +32,10 @@ steht nur dort, wo ein Befehl oder Pfad ihn braucht (in Backticks), dazu `tools/
 - Geschrieben wird ausschließlich in diesem Repository (`lbs-unterrichtstools`).
 - Schülerdaten (Namen, Noten, Beurteilungen) aus der Materialsammlung **nie** in dieses Repository
   übernehmen – das Repository ist öffentlich.
+- **Schularbeiten nicht verraten (Benedikt 22.12.2026):** Aufgaben, Lösungen, Beispiele und Punkte aus
+  Schularbeiten **nie** in dieses Repository schreiben, auch nicht in Doku, `quelle` oder Commits. Quizfragen
+  dürfen denselben Stoff üben, aber mit anderen Beispielen und anderem Wortlaut. Liste „diese Frage ist zu
+  nah an der SA“ nur im Chat nennen, nie hier ablegen.
 
 ## Warenkunde-Quiz
 
@@ -72,7 +76,7 @@ steht nur dort, wo ein Befehl oder Pfad ihn braucht (in Backticks), dazu `tools/
   `python tools/qr_code.py <adresse> bilder/qr-quiz.svg`). Die Adresse ohne Code zeigt bis
   06.11.2026 die 2. Klasse (`ohneCode` in `zugaenge.json`), danach nur mit Code.
 - `daten/fleisch-rindfleisch.csv` darf seit 15.10.2026 bearbeitet werden (Freigabe Benedikt).
-- Spalte `quelle`: woher die Frage stammt (z. B. „SA1 FOOD“, „AA Milch“). Inhalte, die nicht aus
+- Spalte `quelle`: woher die Frage stammt (z. B. „IB Eier W6“, „AA Milch“, nie eine Schularbeit). Inhalte, die nicht aus
   Benedikts Unterlagen stammen, mit „… – bitte prüfen“ markieren.
 - **Zahlen nur mit Beleg (Entscheidung Benedikt 09.11.2026):** Keine Zahl (Temperatur, Fettgehalt,
   Dauer, Prozent, Menge) ohne Beleg. Grundlage ist das Warenkundebuch, die Seite steht in `quelle`.
@@ -93,8 +97,8 @@ steht nur dort, wo ein Befehl oder Pfad ihn braucht (in Backticks), dazu `tools/
   Alle Entscheidungen vom 12.11. und der Umsetzungsplan: `docs/ENTSCHEIDUNGEN_2GH2B.md`.
 - Durchsicht für die Lehrkraft: `durchsicht.html?thema=<datei>.csv` zeigt alle Fragen eines Themas
   mit Lösung, Erklärung und Quelle, Zahlen gelb, „bitte prüfen“ rot.
-- Fragen sollen den Unterrichtsstoff wiederholen: aus Arbeitsaufträgen, Lösungen, Infoblättern,
-  Schularbeiten in der Materialsammlung ableiten. Sprache: österreichisches Deutsch, Sie-Form.
+- Fragen sollen den Unterrichtsstoff wiederholen: aus Arbeitsaufträgen, Lösungen und Infoblättern der
+  Materialsammlung ableiten, nie aus Schularbeiten. Sprache: österreichisches Deutsch, Sie-Form.
 - **Nur Kernstoff (Entscheidung Benedikt 25.10.2026):** kein Zusatzwissen, das in der Stunde nicht
   vorkommt. Kern = Fragenkatalog, Lösungsblatt-Aufgaben, Schularbeit, Wiederholung, Quick-Check.
   Kollegenmaterial (AA III. LG), AMA-Broschüre, LAP-Fragen und IB „Zum Nachschlagen“ nur, wenn

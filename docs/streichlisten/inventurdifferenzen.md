@@ -11,7 +11,7 @@ Quick-Check vor. Diese Fragen stehen hier nicht, sie bleiben.
 **Buchprüfung:** Kein Warenkunde-Thema. Quelle ist das IB W6, das laut eigener Angabe am Fachbuch „Terminal“ (HPT), Kap. 16.7/16.8, S. 88 geprüft wurde (20.08.2026).
 
 - Alle 24 Quizfragen stammen aus IB, LB, Fall-LB oder SA2 der 2GH1b. Nichts ist zu streichen.
-- Kern: Quick-Check (Nr. 1, 2, 6, 13), SA2 Aufgabe 4 a–c (Nr. 5, 6, 20), LB-Aufgaben und Fall (Nr. 8, 15–19, 22–24), Merksatz (Nr. 7).
+- Kern: Quick-Check (Nr. 1, 2, 6, 13), SA2, LB-Aufgaben und Fall (Nr. 8, 15–19, 22–24), Merksatz (Nr. 7).
 - Ergänzt: Karteikarten Nr. 27 (SA2 4c: Inventurdifferenz und Schwund) und Nr. 28 (Quick-Check: vier Inventurformen).
 
 **So geht die Durchsicht:** Alles auf dieser Liste wird gestrichen. Nennen Sie nur die Nummern, die

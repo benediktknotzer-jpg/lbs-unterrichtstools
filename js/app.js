@@ -21,6 +21,8 @@
 
   // Klassenmodus: so viele Sekunden haben die Teams je Frage
   var KLASSE_SEKUNDEN = 30;
+  var KLASSE_HINWEIS = ' Für das Smartboard: nur Multiple Choice und Richtig/Falsch, ' + KLASSE_SEKUNDEN +
+    ' Sekunden je Frage, zwei Teams mit A-B-C-D-Karten.';
 
   // Notenschlüssel der LBS Theresienfeld wie bei den Schularbeiten (100 Punkte = 100 %):
   // 100–91 Sehr gut · 90–81 Gut · 80–61 Befriedigend · 60–51 Genügend · 50–0 Nicht genügend
@@ -96,7 +98,15 @@
     });
   }
 
+  // Vorschau für die Lehrkraft: „&datum=2027-01-13“ in der Adresse zeigt den Stand dieses Tages
+  function vorschauDatum() {
+    var d = new URLSearchParams(location.search).get('datum') || '';
+    return /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : null;
+  }
+
   function heute() {
+    var vorschau = vorschauDatum();
+    if (vorschau) return vorschau;
     var d = new Date();
     return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' +
       String(d.getDate()).padStart(2, '0');
@@ -177,6 +187,7 @@
       thema.titel = eintrag.titel.trim();
       thema.mix = eintrag.mix;
       if (eintrag.auswahl && typeof eintrag.auswahl === 'object') thema.auswahl = eintrag.auswahl;
+      if (eintrag.probe && Array.isArray(eintrag.probe.verteilung)) thema.probe = eintrag.probe;
       return Promise.resolve(thema);
     }
     if (!eintrag || typeof eintrag !== 'object' ||
@@ -189,6 +200,7 @@
     }
     thema.titel = eintrag.titel.trim();
     thema.datei = eintrag.datei.trim();
+    thema.ohneRueckblick = eintrag.rueckblick === false;
     return holeDatei(DATEN + thema.datei).then(function (buffer) {
       var d = window.QuizDaten.dekodiere(buffer);
       var erg = window.QuizDaten.ladeFragen(d.text);
@@ -208,6 +220,16 @@
     return liste.some(function (x) {
       return typeof x === 'number' ? String(x) === String(f.nr) : x === f.thema;
     });
+  }
+
+  // Frage für eine Mischung: Als Unterthema gilt dort der Titel des Themas
+  function kopiere(f, quelle) {
+    var kopie = {};
+    for (var k in f) if (Object.prototype.hasOwnProperty.call(f, k)) kopie[k] = f[k];
+    kopie.unterthema = f.thema;
+    kopie.thema = quelle.titel;
+    kopie.datei = quelle.datei;
+    return kopie;
   }
 
   // Fragen der genannten Themen übernehmen; Unterthema ist dann das ursprüngliche Thema.
@@ -232,10 +254,7 @@
           if (schonDrin[f.frage]) return;
           schonDrin[f.frage] = true;
         }
-        var kopie = {};
-        for (var k in f) if (Object.prototype.hasOwnProperty.call(f, k)) kopie[k] = f[k];
-        kopie.thema = quelle.titel;
-        mischung.fragen.push(kopie);
+        mischung.fragen.push(kopiere(f, quelle));
       });
     });
   }
@@ -306,6 +325,7 @@
           return;
         }
         if (zugang.name) $('kopf-fach').textContent = 'Fachpraktikum · ' + zugang.name;
+        if (vorschauDatum()) $('kopf-fach').textContent += ' · Vorschau ' + vorschauDatum().split('-').reverse().join('.');
         var spaeter = 0;
         themen = geladen.filter(function (t) {
           if (zugang.alle) return true;
@@ -313,6 +333,7 @@
           if (zugang.themen && zugang.themen.indexOf(t.titel) < 0) return false;
           // „freigabe“: Thema erst ab dem Tag, an dem es im Unterricht dran ist
           var ab = zugang.freigabe && zugang.freigabe[t.titel];
+          t.ab = ab || null;
           if (ab && heute() < ab) { spaeter++; return false; }
           return true;
         });
@@ -321,7 +342,9 @@
             ' dazu, sobald sie im Unterricht dran waren.';
           $('start-spaeter').hidden = false;
         }
+        var feste = baueRueckblick().concat(baueProben());
         ergaenzeGesamtMischung();
+        themen = feste.concat(themen);
         zeigeThemen();
       })
       .catch(function (e) {
@@ -382,6 +405,89 @@
     themen.unshift(mischung);
   }
 
+  /* ---------- Fertig zusammengestellte Runden: Rückblick und Schularbeits-Probe ---------- */
+
+  // Zieht so, dass sich Unterthemen und Fragetypen möglichst nicht wiederholen. Dieselbe Frage gibt es
+  // öfter als Auswahl und als offene Antwort, davon kommt nur eine (sonst verrät die erste die zweite).
+  function ziehe(pool, anzahl) {
+    var rest = mische(pool);
+    var gezogen = [];
+    while (gezogen.length < anzahl && rest.length) {
+      var beste = 0;
+      var wenigste = Infinity;
+      rest.forEach(function (f, i) {
+        var gleich = gezogen.reduce(function (n, g) {
+          return n + (g.unterthema === f.unterthema ? 2 : 0) + (g.typ === f.typ ? 1 : 0);
+        }, 0);
+        if (gleich < wenigste) { wenigste = gleich; beste = i; }
+      });
+      var neu = rest.splice(beste, 1)[0];
+      gezogen.push(neu);
+      rest = rest.filter(function (f) { return f.frage !== neu.frage; });
+    }
+    return gezogen;
+  }
+
+  // Aus mehreren Themen reihum ziehen, damit ein großes Thema die kleinen nicht verdrängt
+  function zieheReihum(quellen, anzahl, art) {
+    var liste = mische(quellen.filter(function (t) { return poolFuer(t.fragen, art).length; }));
+    var gezogen = [];
+    liste.forEach(function (t, i) {
+      var n = Math.floor(anzahl / liste.length) + (i < anzahl % liste.length ? 1 : 0);
+      if (!n) return;
+      gezogen = gezogen.concat(ziehe(poolFuer(t.fragen, art).map(function (f) { return kopiere(f, t); }), n));
+    });
+    return gezogen;
+  }
+
+  /* Rückblick zum Stundeneinstieg: 2 Fragen vom letzten Unterrichtstag, 2 vom Tag davor, 1 ältere.
+     Die Tage kommen aus „freigabe“; das Thema von heute zählt noch nicht, es war noch nicht dran. */
+  function baueRueckblick() {
+    var gruppen = {};
+    themen.forEach(function (t) {
+      if (t.mix || t.ohneRueckblick || !t.ab || t.ab >= heute() || !t.fragen.length) return;
+      (gruppen[t.ab] = gruppen[t.ab] || []).push(t);
+    });
+    var tage = Object.keys(gruppen).sort().reverse();
+    if (tage.length < 2) return [];
+    var letzte = gruppen[tage[0]];
+    var davor = gruppen[tage[1]];
+    var aelter = tage.slice(2).reduce(function (a, tag) { return a.concat(gruppen[tag]); }, []);
+    var titel = function (t) { return t.titel; };
+    return [{
+      titel: 'Rückblick', fest: 'rueckblick', ohneNote: true, mix: [], fehler: [], hinweise: [],
+      fragen: letzte.concat(davor, aelter).reduce(function (a, t) { return a.concat(t.fragen); }, []),
+      info: '5 Fragen zum Einstieg in die Stunde: ' + letzte.concat(davor).map(titel).join(' · ') +
+        (aelter.length ? ' · dazu eine ältere Frage' : ''),
+      ziehe: function (art) {
+        return zieheReihum(letzte, aelter.length ? 2 : 3, art)
+          .concat(zieheReihum(davor, 2, art), zieheReihum(aelter, 1, art));
+      }
+    }];
+  }
+
+  /* Schularbeits-Probe: „probe“ in themen.json sagt, wie viele Fragen aus welchem Thema kommen.
+     Gezogen wird aus der Mischung, dort ist nur Stoff der Schularbeit. */
+  function baueProben() {
+    return themen.filter(function (t) { return t.mix && t.probe && t.fragen.length; }).map(function (t) {
+      var gesamt = t.probe.verteilung.reduce(function (n, v) { return n + v.anzahl; }, 0);
+      return {
+        titel: t.probe.titel, fest: 'probe', mix: [], fehler: [], hinweise: [], fragen: t.fragen,
+        info: gesamt + ' Fragen mit Note aus allen Themen der Schularbeit',
+        details: 'Das ist eine Übung und nicht die Schularbeit: Dort schreiben Sie auch ganze Sätze. ' +
+          'Lernen Sie den Stoff, nicht die Fragen',
+        ziehe: function (art) {
+          return t.probe.verteilung.reduce(function (a, v) {
+            return a.concat(ziehe(poolFuer(t.fragen, art).filter(function (f) {
+              return f.datei === v.datei && a.indexOf(f) < 0 &&
+                (!v.nur || v.nur.indexOf(f.unterthema) >= 0) && (!v.ohne || v.ohne.indexOf(f.unterthema) < 0);
+            }), v.anzahl));
+          }, []);
+        }
+      };
+    });
+  }
+
   /* ---------- Startseite ---------- */
 
   function unterthemen(fragen) {
@@ -398,7 +504,8 @@
     var liste = $('themen-liste');
     leere(liste);
     themen.forEach(function (t) {
-      var karte = el('div', 'thema-karte' + (t.mix ? ' mischung' : '') + (t.gesamt ? ' gesamt' : ''));
+      var karte = el('div', 'thema-karte' + (t.mix ? ' mischung' : '') + (t.gesamt ? ' gesamt' : '') +
+        (t.fest ? ' fest' : ''));
       var b = knopf('thema-knopf');
       b.appendChild(el('span', 'thema-name', t.titel));
       var quiz = poolFuer(t.fragen, 'ueben');
@@ -411,10 +518,11 @@
       }
       if (karten.length) teile.push(mehrzahl(karten.length, 'Karteikarte', 'Karteikarten'));
       var info = t.fragen.length ? teile.join(' · ') : 'Derzeit nicht verfügbar';
+      if (t.fest) info = t.info;
       if (t.gesamt && t.fragen.length) info += ' · Themen selbst auswählen, z. B. nur Milch und Käse';
       b.appendChild(el('span', 'thema-anzahl', info));
       if (t.fragen.length) {
-        b.appendChild(el('span', 'thema-los', 'Quiz starten ›'));
+        b.appendChild(el('span', 'thema-los', (t.fest ? t.titel.split(' ')[0] : 'Quiz') + ' starten ›'));
         b.addEventListener('click', function () { oeffneEinstellungen(t); });
       } else {
         b.disabled = true;
@@ -495,11 +603,14 @@
 
   function oeffneEinstellungen(t) {
     gewaehlt = t;
-    $('einst-titel').textContent = 'Quiz: ' + t.titel;
+    $('einst-titel').textContent = t.fest ? t.titel : 'Quiz: ' + t.titel;
+    // Rückblick und Probe sind fertig zusammengestellt: nichts anzuhaken, keine Anzahl
+    $('einst-themenwahl').hidden = !!t.fest;
+    $('einst-anzahl').closest('fieldset').hidden = !!t.fest;
 
     // Karteikarten und Klassenquiz nur anbieten, wenn das Thema passende Fragen hat
     var hatQuiz = poolFuer(t.fragen, 'ueben').length > 0;
-    $('modus-karten').hidden = !poolFuer(t.fragen, 'karten').length;
+    $('modus-karten').hidden = !!t.fest || !poolFuer(t.fragen, 'karten').length;
     $('modus-klasse').hidden = !poolFuer(t.fragen, 'klasse').length;
     $('einst-modus').closest('fieldset').hidden = $('modus-karten').hidden && $('modus-klasse').hidden;
     $('einst-modus').querySelector('input[value="ueben"]').closest('label').hidden = !hatQuiz;
@@ -525,6 +636,13 @@
   function aktualisiereInfo() {
     if (!gewaehlt) return;
     var art = gewaehlteArt();
+    if (gewaehlt.fest) {
+      $('einst-info').textContent = gewaehlt.info + '. ' + (gewaehlt.details ? gewaehlt.details + '. ' : '') +
+        'Jede Runde bringt andere Fragen.' + (art === 'klasse' ? KLASSE_HINWEIS : '');
+      $('einst-start').textContent = gewaehlt.titel.split(' ')[0] + ' starten';
+      $('einst-start').disabled = false;
+      return;
+    }
     var n = gefilterteFragen().length;
     var anzahl = gewaehlteAnzahl(n);
     var wort = art === 'karten' ? ['Karteikarte', 'Karteikarten'] : ['Frage', 'Fragen'];
@@ -534,8 +652,7 @@
     if (art === 'karten') {
       text += ' Überlegen Sie die Antwort selbst, dann decken Sie die Musterantwort auf – wie beim Fragenkatalog.';
     } else if (art === 'klasse') {
-      text += ' Für das Smartboard: nur Multiple Choice und Richtig/Falsch, ' + KLASSE_SEKUNDEN +
-        ' Sekunden je Frage, zwei Teams mit A-B-C-D-Karten.';
+      text += KLASSE_HINWEIS;
     }
     if (!n) text = gewaehlt.mix ? 'Bitte haken Sie mindestens ein Thema an.' : 'Bitte haken Sie mindestens ein Unterthema an.';
     $('einst-info').textContent = text;
@@ -548,6 +665,10 @@
   $('einst-anzahl').addEventListener('change', aktualisiereInfo);
   $('einst-zurueck').addEventListener('click', function () { zeige('start', 'push'); });
   $('einst-start').addEventListener('click', function () {
+    if (gewaehlt.fest) {
+      starteRunde(gewaehlt.ziehe(gewaehlteArt()), 'push', gewaehlteArt());
+      return;
+    }
     var pool = mische(gefilterteFragen());
     starteRunde(pool.slice(0, gewaehlteAnzahl(pool.length)), 'push', gewaehlteArt());
   });
@@ -1255,8 +1376,10 @@
     var offen = erg.filter(function (e) { return !e.korrekt; });
     var liste = $('erg-falsch-liste');
     leere(liste);
-    $('erg-note-zeile').hidden = art !== 'ueben';
-    $('erg-schluessel-tabelle').hidden = art !== 'ueben';
+    // Der Rückblick ist zum Aufwärmen, darum ohne Note
+    var mitNote = art === 'ueben' && !letzteRunde.thema.ohneNote;
+    $('erg-note-zeile').hidden = !mitNote;
+    $('erg-schluessel-tabelle').hidden = !mitNote;
 
     if (art === 'karten') {
       $('erg-titel').textContent = 'Karteikarten: ' + letzteRunde.thema.titel;
