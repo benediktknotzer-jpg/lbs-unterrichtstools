@@ -7,6 +7,9 @@ Stand: 22. Dezember 2026 · für Benedikt Knotzer (knb)
 Übergabe für einen neuen Chat (`/uebergabe` liest diesen Abschnitt und „Offene Punkte“).
 Bei jedem Commit aktualisieren.
 
+**22.12. – Quiz auf „du“ umgestellt (Benedikt):** 348 Zeilen in den CSVs, alle Texte der App und das
+Zugangsblatt. „Sie“ steht nur noch in Gesprächen mit Kunden und für die Ware („Sie wird conchiert“).
+
 **22.12. – Probe zur 2. Schularbeit mit offenen Fragen (Auftrag Benedikt):** 6 der 20 Fragen sind jetzt offene
 Antworten, je eine aus Feinkost, Eier, Fische, Inventur, Diät und Bio (`"offen"` in `themen.json`, am Smartboard
 nur geschlossene). Dafür 21 offene Fragen neu: Feinkost 6, Fische 6, Inventur 4, Bio 5, mit 95 Probeantworten

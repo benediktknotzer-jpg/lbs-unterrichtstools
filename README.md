@@ -189,7 +189,7 @@ Berichtigung – sie erscheint nach dem Antippen, damit die Lehrlinge sehen, was
 im Quiz gemischt und müssen durch Antippen zugeordnet werden.
 
 ```
-80;Teilstücke Rind;ZU;Ordnen Sie die Teilstücke der Verwendung zu.;Tafelspitz = Sieden | Beiried = Kurzbraten | Wadschinken = Gulasch;;;;AMA
+80;Teilstücke Rind;ZU;Ordne die Teilstücke der Verwendung zu.;Tafelspitz = Sieden | Beiried = Kurzbraten | Wadschinken = Gulasch;;;;AMA
 ```
 
 **RH – Reihenfolge:** In `richtig` stehen die Schritte **in der richtigen Reihenfolge**, getrennt
@@ -197,7 +197,7 @@ durch `|`. Mindestens drei Schritte. Im Quiz werden sie gemischt und müssen der
 angetippt werden. Ideal für Arbeitsabläufe (Herstellung, Warenannahme, Verkostung …).
 
 ```
-81;Käseherstellung;RH;Bringen Sie die Schritte in die richtige Reihenfolge.;Milch vorbereiten | Lab zugeben | Käsebruch schneiden | Molke abtrennen | Pressen | Salzen | Reifen;;;;Film Käse
+81;Käseherstellung;RH;Bringe die Schritte in die richtige Reihenfolge.;Milch vorbereiten | Lab zugeben | Käsebruch schneiden | Molke abtrennen | Pressen | Salzen | Reifen;;;;Film Käse
 ```
 
 **LT – Lückentext:** In `frage` steht die Aufgabe, in `richtig` der Text – die Wörter für die
@@ -206,7 +206,7 @@ In `falsch1` bis `falsch3` können Sie bis zu drei **Ablenkwörter** angeben, di
 Auswahl stehen (optional – macht die Aufgabe schwieriger).
 
 ```
-82;Fettgehalt;LT;Ergänzen Sie den Text.;F.i.T. bedeutet Fett in der [Trockenmasse]. Für die Ernährung ist der Fettgehalt [absolut] aussagekräftiger.;Eiweiß;relativ;;SA1 FOOD
+82;Fettgehalt;LT;Ergänze den Text.;F.i.T. bedeutet Fett in der [Trockenmasse]. Für die Ernährung ist der Fettgehalt [absolut] aussagekräftiger.;Eiweiß;relativ;;IB Käse
 ```
 
 So sieht die Lücke im Quiz aus: wie eine graue Antwortlinie auf dem Arbeitsblatt. Die Lehrlinge
@@ -229,11 +229,11 @@ Karteikarten und nicht im Klassenquiz.
 |--------|--------|
 | `richtig` | die Musterantwort (wird nach dem Prüfen angezeigt) |
 | `falsch1` | die Schlüsselbegriffe, getrennt durch `\|`; gleichwertige Schreibweisen durch `/` |
-| `falsch2` | wie viele Begriffe genügen (leer = alle), z. B. `2` bei „Nennen Sie zwei …“ |
+| `falsch2` | wie viele Begriffe genügen (leer = alle), z. B. `2` bei „Nenne zwei …“ |
 | `falsch3` | bleibt leer |
 
 ```
-105;Sauermilch und Rahm;OA;Nennen Sie zwei Sauermilchprodukte.;Zum Beispiel Sauermilch, Joghurt, Buttermilch, Skyr, Kefir.;Joghurt/Jogurt | Buttermilch | Skyr | Sauermilch | Kefir;2;;Buch S. 92–93
+105;Sauermilch und Rahm;OA;Nenne zwei Sauermilchprodukte.;Zum Beispiel Sauermilch, Joghurt, Buttermilch, Skyr, Kefir.;Joghurt/Jogurt | Buttermilch | Skyr | Sauermilch | Kefir;2;;Buch S. 92–93
 ```
 
 So nachsichtig ist die Korrektur (`js/oa.js`): Groß- und Kleinschreibung, Umlaute (`ae` = `ä`),

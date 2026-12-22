@@ -98,7 +98,10 @@ steht nur dort, wo ein Befehl oder Pfad ihn braucht (in Backticks), dazu `tools/
 - Durchsicht für die Lehrkraft: `durchsicht.html?thema=<datei>.csv` zeigt alle Fragen eines Themas
   mit Lösung, Erklärung und Quelle, Zahlen gelb, „bitte prüfen“ rot.
 - Fragen sollen den Unterrichtsstoff wiederholen: aus Arbeitsaufträgen, Lösungen und Infoblättern der
-  Materialsammlung ableiten, nie aus Schularbeiten. Sprache: österreichisches Deutsch, Sie-Form.
+  Materialsammlung ableiten, nie aus Schularbeiten. Sprache: österreichisches Deutsch.
+- **Anrede du (Benedikt 22.12.2026, ersetzt die Sie-Form):** Fragen, Erklärungen und App-Texte sprechen die
+  Lehrlinge mit „du“ an („Nenne zwei …“, „Was empfiehlst du?“). „Sie“ bleibt nur, wo jemand mit Kunden spricht
+  (`„Wofür brauchen Sie den Käse?“`). Karteikarten folgen der Katalog-Lösung im Wortlaut, nur die Anrede ist „du“.
 - **Nur Kernstoff (Entscheidung Benedikt 25.10.2026):** kein Zusatzwissen, das in der Stunde nicht
   vorkommt. Kern = Fragenkatalog, Lösungsblatt-Aufgaben, Schularbeit, Wiederholung, Quick-Check.
   Kollegenmaterial (AA III. LG), AMA-Broschüre, LAP-Fragen und IB „Zum Nachschlagen“ nur, wenn

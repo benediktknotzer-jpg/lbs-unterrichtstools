@@ -34,9 +34,9 @@ Zugangsblatt `zugang.html?code=2GH2B-MILCH`. Durchsicht aller Fragen mit Lösung
 | 5 | Mi 09.12. | **Lehrausgang Vöslauer** (FP-Block entfällt; keine Quizfragen) | – | – | SA1 |
 | 6 | Mo 14.12. | **SA1** · danach Feinkost und Fertigkost (Termin fest seit 28.11.) | Feinkost, Fertigkost & Zusatzverkauf (Freigabe 14.12.) · Beratungsfälle | **II. LG neu** (W5) | SA2 |
 | 6 | Di 15.12. | Zusatzverkauf kompakt (ohne Expertengruppen und Warenkorb-Challenge) · Eier (Quiz am Beamer, ohne Turnus-Blatt) | Feinkost, Fertigkost & Zusatzverkauf · Eier | **II. LG neu** (W6) | SA2 |
-| 6 | Mi 16.12. | Rückgabe SA1 · Fische | Fische | II. LG Teil 1 + 2 (W6) | SA2 |
+| 6 | Mi 16.12. | Rückgabe SA1 · Fische | Fische | II. LG Teil 1 (W6), Teil 2 am 11.01. | SA2 |
 | 7 | **Sa 09.01.** (Std. 3–4) | Inventurdifferenzen (vorgezogen von Mo 11.01.) | Inventurdifferenzen | – | SA2 |
-| 8 | Mo 11.01. | Projektstart Verkaufs- und Werbeaktion, Einkauf und Kalkulation | – | – | nein |
+| 8 | Mo 11.01. | **Fische Teil 2** (35 Min., verschoben vom 16.12.) · Projektstart Verkaufs- und Werbeaktion, Einkauf und Kalkulation | Fische | II. LG Teil 2 (W6) | SA2 |
 | 8 | Di 12.01. | Fette · Kakao | Speisefette & Speiseöle · Kakao & Schokolade | **II. LG neu** (W8) | SA2 |
 | 8 | Mi 13.01. | Diät · Bio (letzter SA2-Stoff) | Diätetische Lebensmittel · Biowaren · ab heute Wiederholung zur 2. Schularbeit | **II. LG neu** (W8, gemeinsam) | SA2 |
 | 9 | Mo 18.01. | Wiederholung SA2 (Quiz-Duell auf Papier) · Projektarbeit | Wiederholung zur 2. Schularbeit | – | – |

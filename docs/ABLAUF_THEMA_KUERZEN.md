@@ -15,7 +15,7 @@ Festgelegt mit Benedikt am 25.10.2026, zuerst an Milch erprobt
   SA1: `Woche_05…/14_SA1_Lösung_FP_W5.docx`, SA2: `Woche_08…/` (SA2 und Lösung, Wiederholungsblatt).
   Kollegenmaterial aus dem III. Lehrgang (`08_…/III-LG_2026-02_FP_Food_2GH/`, „AA … III. LG“)
   ist **kein** Unterricht der 2GH1b.
-- Keine Schülerdaten ins Repository. Sprache: österreichisches Deutsch, Sie-Form.
+- Keine Schülerdaten ins Repository. Sprache: österreichisches Deutsch, Anrede „du“, mit Kunden „Sie“.
 
 ## Warenkundebuch
 

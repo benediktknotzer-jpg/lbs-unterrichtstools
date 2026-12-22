@@ -75,7 +75,7 @@
   </header>
 
   <main class="knb-inhalt">
-    <p class="knb-anleitung nur-blatt">Scannen Sie den QR-Code mit der Handy-Kamera und tippen Sie auf den Link.</p>
+    <p class="knb-anleitung nur-blatt">Scanne den QR-Code mit der Handy-Kamera und tippe auf den Link.</p>
     <div id="zugang-fehler" class="knb-hinweis" hidden></div>
     <img class="zugang-qr" src="bilder/qr-quiz.svg" width="330" height="330"
          alt="QR-Code zum Warenkunde-Quiz">
@@ -86,13 +86,13 @@
       <h2 class="knb-abschnitt">So geht’s</h2>
       <ol class="zugang-schritte">
         <li>QR-Code mit der Kamera scannen oder die Adresse oben im Browser eingeben.
-          <span id="zugang-code-hinweis" hidden>Fragt die Seite nach dem Klassen-Code, tippen Sie den Code unter
+          <span id="zugang-code-hinweis" hidden>Fragt die Seite nach dem Klassen-Code, tippe den Code unter
           dem QR-Code ein.</span></li>
         <li>Thema wählen, bei Bedarf ein Unterthema und die Anzahl der Fragen, dann „Quiz starten“.
           „Alle Themen gemischt“ mit 5 Fragen ist ideal für zwischendurch.</li>
-        <li>Nach jeder Frage sehen Sie sofort, ob Sie richtig liegen – und warum.</li>
-        <li>Am Ende bekommen Sie Prozent und Note nach dem Notenschlüssel der Schularbeit und sehen, welches
-          Unterthema noch nicht sitzt. Mit „Falsche Fragen wiederholen“ üben Sie gezielt nach.</li>
+        <li>Nach jeder Frage siehst du sofort, ob du richtig liegst – und warum.</li>
+        <li>Am Ende bekommst du Prozent und Note nach dem Notenschlüssel der Schularbeit und siehst, welches
+          Unterthema noch nicht sitzt. Mit „Falsche Fragen wiederholen“ übst du gezielt nach.</li>
         <li>Bei Themen mit Fragenkatalog gibt es die Art „Karteikarten“: Antwort selbst überlegen, Musterantwort
           aufdecken – so wie bei der Schularbeit.</li>
       </ol>
@@ -141,7 +141,7 @@
       var feld = document.getElementById('zugang-code');
       feld.textContent = code;
       var unter = document.createElement('span');
-      unter.textContent = 'Ihr Klassen-Code';
+      unter.textContent = 'Dein Klassen-Code';
       feld.appendChild(unter);
       feld.hidden = false;
       document.getElementById('zugang-code-hinweis').hidden = false;

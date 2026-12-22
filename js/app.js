@@ -151,7 +151,7 @@
   window.addEventListener('popstate', function (ev) {
     var ziel = (ev.state && ev.state.ansicht) || 'start';
     if (aktuelleAnsicht === 'quiz' && ziel !== 'quiz' && runde && runde.pos < runde.fragen.length) {
-      if (!window.confirm('Quiz wirklich beenden? Ihr Fortschritt geht verloren.')) {
+      if (!window.confirm('Quiz wirklich beenden? Dein Fortschritt geht verloren.')) {
         history.pushState({ ansicht: 'quiz' }, '');
         return;
       }
@@ -249,7 +249,7 @@
       quelle.fragen.forEach(function (f) {
         if (nur && !trifft(nur, f)) return;
         if (trifft(ohne, f)) return;
-        // Nur Multiple Choice vergleichen: „Ordnen Sie zu.“ steht zu Recht bei vielen Fragen
+        // Nur Multiple Choice vergleichen: „Ordne zu.“ steht zu Recht bei vielen Fragen
         if (f.typ === 'MC') {
           if (schonDrin[f.frage]) return;
           schonDrin[f.frage] = true;
@@ -279,9 +279,9 @@
     if (location.protocol === 'file:') {
       zeigeStartFehler('Das Quiz muss über einen Webserver geöffnet werden', [
         'Die Datei wurde direkt vom Computer geöffnet (file://). Browser erlauben dann das Laden der Fragen nicht.',
-        [document.createTextNode('Starten Sie im Ordner des Quiz einen lokalen Server, z. B. mit '),
+        [document.createTextNode('Starte im Ordner des Quiz einen lokalen Server, z. B. mit '),
           el('code', null, 'python -m http.server 8000'),
-          document.createTextNode(', und öffnen Sie dann '),
+          document.createTextNode(', und öffne dann '),
           el('code', null, 'http://localhost:8000'),
           document.createTextNode('. Details stehen in der README.')]
       ]);
@@ -369,7 +369,7 @@
       var zug = (z.zugaenge || []).filter(function (x) {
         return String(x.code || '').toUpperCase() === code;
       })[0];
-      if (!zug) return { sperre: 'Den Klassen-Code „' + code + '“ gibt es nicht. Bitte prüfen Sie die Schreibweise.' };
+      if (!zug) return { sperre: 'Den Klassen-Code „' + code + '“ gibt es nicht. Bitte prüfe die Schreibweise.' };
       if (zug.aktiv !== true) return { sperre: 'Dieser Zugang ist derzeit nicht freigegeben.' };
       return { klasse: String(zug.klasse), themen: zug.themen || null, name: zug.name || '',
         freigabe: (zug.freigabe && typeof zug.freigabe === 'object') ? zug.freigabe : null };
@@ -475,8 +475,8 @@
       return {
         titel: t.probe.titel, fest: 'probe', mix: [], fehler: [], hinweise: [], fragen: t.fragen,
         info: gesamt + ' Fragen mit Note aus allen Themen der Schularbeit, ' + offen + ' davon zum Selberschreiben',
-        details: 'Das ist eine Übung und nicht die Schularbeit: Dort schreiben Sie auch ganze Sätze. ' +
-          'Lernen Sie den Stoff, nicht die Fragen',
+        details: 'Das ist eine Übung und nicht die Schularbeit: Dort schreibst du auch ganze Sätze. ' +
+          'Lerne den Stoff, nicht die Fragen',
         ziehe: function (art) {
           return t.probe.verteilung.reduce(function (a, v) {
             var pool = poolFuer(t.fragen, art).filter(function (f) {
@@ -654,14 +654,14 @@
     var anzahl = gewaehlteAnzahl(n);
     var wort = art === 'karten' ? ['Karteikarte', 'Karteikarten'] : ['Frage', 'Fragen'];
     var text = anzahl === n
-      ? 'Sie bekommen ' + (n === 1 ? '' : 'alle ') + mehrzahl(n, wort[0], wort[1]) + ' in zufälliger Reihenfolge.'
-      : 'Sie bekommen ' + anzahl + ' von ' + mehrzahl(n, wort[0], wort[1]) + ' in zufälliger Reihenfolge.';
+      ? 'Du bekommst ' + (n === 1 ? '' : 'alle ') + mehrzahl(n, wort[0], wort[1]) + ' in zufälliger Reihenfolge.'
+      : 'Du bekommst ' + anzahl + ' von ' + mehrzahl(n, wort[0], wort[1]) + ' in zufälliger Reihenfolge.';
     if (art === 'karten') {
-      text += ' Überlegen Sie die Antwort selbst, dann decken Sie die Musterantwort auf – wie beim Fragenkatalog.';
+      text += ' Überlege dir die Antwort selbst, dann deck die Musterantwort auf – wie beim Fragenkatalog.';
     } else if (art === 'klasse') {
       text += KLASSE_HINWEIS;
     }
-    if (!n) text = gewaehlt.mix ? 'Bitte haken Sie mindestens ein Thema an.' : 'Bitte haken Sie mindestens ein Unterthema an.';
+    if (!n) text = gewaehlt.mix ? 'Bitte hake mindestens ein Thema an.' : 'Bitte hake mindestens ein Unterthema an.';
     $('einst-info').textContent = text;
     $('einst-start').textContent = art === 'karten' ? 'Karteikarten starten'
       : art === 'klasse' ? 'Klassenquiz starten' : 'Quiz starten';
@@ -768,7 +768,7 @@
 
     if (runde.art === 'karten' || runde.art === 'klasse') {
       $('quiz-anleitung').textContent = runde.art === 'karten'
-        ? 'Überlegen Sie die Antwort – laut, im Kopf oder auf einem Zettel. Dann drehen Sie die Karte um.'
+        ? 'Überlege dir die Antwort – laut, im Kopf oder auf einem Zettel. Dann dreh die Karte um.'
         : f.typ === 'RF'
           ? 'Richtig oder falsch? Jedes Team hält seine Karte hoch: A = richtig, B = falsch.'
           : 'Jedes Team hält seine Karte hoch: A, B, C oder D.';
@@ -782,17 +782,17 @@
     }
 
     var anleitung = {
-      MC: 'Wählen Sie die richtige Antwort.',
-      MM: 'Achtung: Hier können mehrere Antworten richtig sein. Wählen Sie alle richtigen aus und ' +
-        'tippen Sie dann auf „Antwort prüfen“.',
+      MC: 'Wähle die richtige Antwort.',
+      MM: 'Achtung: Hier können mehrere Antworten richtig sein. Wähle alle richtigen aus und ' +
+        'tippe dann auf „Antwort prüfen“.',
       RF: 'Ist diese Aussage richtig oder falsch?',
-      ZU: 'Tippen Sie unten auf die passende Antwort – sie kommt in das markierte Feld. ' +
+      ZU: 'Tippe unten auf die passende Antwort – sie kommt in das markierte Feld. ' +
         'Zum Ändern das Feld antippen.',
-      RH: 'Tippen Sie die Schritte unten in der richtigen Reihenfolge an. Zum Ändern einen Schritt antippen.',
-      LT: 'Tippen Sie unten auf das passende Wort – es kommt in die markierte Lücke. ' +
+      RH: 'Tippe die Schritte unten in der richtigen Reihenfolge an. Zum Ändern einen Schritt antippen.',
+      LT: 'Tippe unten auf das passende Wort – es kommt in die markierte Lücke. ' +
         'Zum Ändern die Lücke antippen.' + (f.typ === 'LT' && f.ablenker.length
           ? ' Achtung: Es gibt mehr Wörter als Lücken.' : ''),
-      OA: 'Schreiben Sie Ihre Antwort in das Feld. Das Quiz sucht die Fachbegriffe – ' +
+      OA: 'Schreib deine Antwort in das Feld. Das Quiz sucht die Fachbegriffe – ' +
         'Groß- und Kleinschreibung und kleine Tippfehler sind egal.'
     };
     $('quiz-anleitung').textContent = anleitung[f.typ];
@@ -929,7 +929,7 @@
     feld.setAttribute('aria-labelledby', 'quiz-frage');
     feld.setAttribute('autocomplete', 'off');
     feld.setAttribute('autocapitalize', 'sentences');
-    feld.placeholder = 'Ihre Antwort …';
+    feld.placeholder = 'Deine Antwort …';
     bereich.appendChild(feld);
     if (q.mindestens < q.begriffe.length) {
       bereich.appendChild(el('p', 'oa-hinweis', 'Es genügen ' + q.mindestens + ' von ' + q.begriffe.length +
@@ -1012,7 +1012,7 @@
       vorne.setAttribute('aria-hidden', String(umgedreht));
       hinten.setAttribute('aria-hidden', String(!umgedreht));
       if (!umgedreht || !wahl.hidden) return;
-      $('quiz-anleitung').textContent = 'Vergleichen Sie mit Ihrer Antwort. Gewusst? ' +
+      $('quiz-anleitung').textContent = 'Vergleiche mit deiner Antwort. Gewusst? ' +
         'Sonst „Nochmal“ – die Karte kommt am Ende der Runde wieder.';
       wahl.hidden = false;
       gewusst.focus({ preventScroll: true });
@@ -1253,7 +1253,7 @@
 
   $('quiz-beenden').addEventListener('click', function () {
     if (runde.ergebnisse.length &&
-        !window.confirm('Quiz wirklich beenden? Ihr Fortschritt geht verloren.')) return;
+        !window.confirm('Quiz wirklich beenden? Dein Fortschritt geht verloren.')) return;
     stoppeUhr();
     runde = null;
     aktualisiereInfo();
@@ -1274,16 +1274,16 @@
     inhalt.appendChild(zeile('falsch-frage', q.frage));
 
     if (q.typ === 'MC') {
-      inhalt.appendChild(zeile('zeile-ihre', '✗ Ihre Antwort: ' + e.gegeben));
+      inhalt.appendChild(zeile('zeile-ihre', '✗ Deine Antwort: ' + e.gegeben));
       inhalt.appendChild(zeile('zeile-richtig', '✓ Richtig: ' + q.richtig));
     } else if (q.typ === 'MM') {
-      inhalt.appendChild(zeile('zeile-ihre', '✗ Ihre Auswahl: ' + e.gegeben.join(' · ')));
+      inhalt.appendChild(zeile('zeile-ihre', '✗ Deine Auswahl: ' + e.gegeben.join(' · ')));
       inhalt.appendChild(zeile('zeile-richtig', '✓ Richtig: ' + q.richtige.join(' · ')));
     } else if (q.typ === 'RF') {
-      inhalt.appendChild(zeile('zeile-ihre', '✗ Ihre Antwort: ' + rfText(e.gegeben)));
+      inhalt.appendChild(zeile('zeile-ihre', '✗ Deine Antwort: ' + rfText(e.gegeben)));
       inhalt.appendChild(zeile('zeile-richtig', '✓ ' + (q.erklaerung || 'Die Aussage ist ' + rfText(q.richtig) + '.')));
     } else if (q.typ === 'OA') {
-      inhalt.appendChild(zeile('zeile-ihre', '✗ Ihre Antwort: ' + e.gegeben));
+      inhalt.appendChild(zeile('zeile-ihre', '✗ Deine Antwort: ' + e.gegeben));
       if (e.oa && e.oa.gefunden.length) {
         inhalt.appendChild(zeile('zeile-richtig', '✓ Gefunden: ' + begriffNamen(q, e.oa.gefunden).join(' · ')));
       }
@@ -1327,7 +1327,7 @@
     return li;
   }
 
-  // Karteikarte oder Klassenquiz: Frage mit Lösung (ohne „Ihre Antwort“)
+  // Karteikarte oder Klassenquiz: Frage mit Lösung (ohne „Deine Antwort“)
   function loesungEintrag(e, nr) {
     var q = e.q;
     var li = el('li', 'tabelle');
@@ -1393,8 +1393,8 @@
       $('erg-prozent').textContent = richtig + ' von ' + erg.length;
       $('erg-anzahl').textContent = 'Karten auf Anhieb gewusst';
       $('erg-text').textContent = richtig === erg.length
-        ? 'Alles auf Anhieb gewusst – so sind Sie für die Schularbeit gerüstet.'
-        : 'Am Ende saßen alle Karten. Die unten brauchten mehrere Anläufe – üben Sie sie morgen noch einmal.';
+        ? 'Alles auf Anhieb gewusst – so bist du für die Schularbeit gerüstet.'
+        : 'Am Ende saßen alle Karten. Die unten brauchten mehrere Anläufe – übe sie morgen noch einmal.';
       $('erg-falsch-titel').textContent = 'Mehrere Anläufe gebraucht – die Musterantworten';
       $('erg-wiederholen').textContent = 'Diese Karten nochmals üben (' + offen.length + ')';
       offen.forEach(function (e, i) { liste.appendChild(loesungEintrag(e, i + 1)); });
@@ -1422,7 +1422,7 @@
           : b.prozent >= 91 ? 'Ausgezeichnet!'
             : b.prozent >= 81 ? 'Sehr gut gemacht!'
               : b.prozent >= 61 ? 'Gut – da geht noch mehr.'
-                : 'Weiter üben – wiederholen Sie die falschen Fragen.';
+                : 'Weiter üben – wiederhole die falschen Fragen.';
 
       var schluessel = $('erg-schluessel');
       leere(schluessel);
