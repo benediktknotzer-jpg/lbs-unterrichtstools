@@ -3,14 +3,14 @@
 ## Durchsicht 22.12.2026: Vorschläge nach Wirkung gereiht
 
 Grundlage: App und alle Fragen geprüft, Stundenvorbereitungen W7 bis W9 gelesen, Lernforschung
-nachgeschlagen. **Nr. 1 und 2 sind seit 22.12. gebaut** (Auftrag Benedikt), der Rest wartet auf seine Entscheidung.
+nachgeschlagen. **Nr. 1 und 2 sind seit 22.12. gebaut, Nr. 3 und Nr. 4 (auf Papier) seit 23.12.** (Auftrag Benedikt), der Rest wartet auf seine Entscheidung.
 
 | Nr. | Vorschlag | Was die Lehrlinge davon haben | Aufwand | Braucht Entscheidung |
 |---|---|---|---|---|
 | 1 ✔ | **Rückblick:** Knopf ganz oben, fünf Fragen. Zwei vom letzten Thema, zwei vom Thema davor, eine ältere. Die App rechnet das aus den Freigabe-Daten aus. | Alter Stoff kommt von selbst wieder, als Einstieg in jede Stunde. Ohne Speicherung. | klein | nein |
 | 2 ✔ | **Schularbeits-Probe:** 20 Fragen aus allen Themen der Schularbeit, mit Note. | Ein machbares Ziel statt 476 Fragen im Mischquiz zur 2. SA. Der Vorrat muss dafür nicht weiter gekürzt werden. | klein bis mittel | nein |
-| 3 | **Zwei Abstimmungen im Klassenmodus:** Karten hoch, Ergebnis nicht auflösen, zwei Minuten zu zweit begründen, noch einmal Karten hoch, dann auflösen. | Die Klasse muss begründen statt raten. | klein | nein |
-| 4 | **Lernkartei:** Stapel mit 8 bis 10 Karten, gewusste Karten kommen an drei späteren Tagen wieder. | Am stärksten belegt für Wissen, das nach Wochen noch da ist. | mittel | **ja:** Der Lernstand müsste am Handy des Lehrlings gespeichert werden (nur dort, kein Name, nichts geht hinaus). Bisher gilt „keine Speicherung“. |
+| 3 ✔ | **Zwei Abstimmungen im Klassenmodus:** Karten hoch, Ergebnis nicht auflösen, zwei Minuten zu zweit begründen, noch einmal Karten hoch, dann auflösen. | Die Klasse muss begründen statt raten. | klein | nein |
+| 4 ✔ auf Papier (`karten.html`, 23.12.) | **Lernkartei:** Stapel mit 8 bis 10 Karten, gewusste Karten kommen an drei späteren Tagen wieder. | Am stärksten belegt für Wissen, das nach Wochen noch da ist. | mittel | **ja:** Der Lernstand müsste am Handy des Lehrlings gespeichert werden (nur dort, kein Name, nichts geht hinaus). Bisher gilt „keine Speicherung“. |
 | 5 | **Bild- und Filmfragen:** kurze stumme 3D-Clips, wo sich etwas verändert (Homogenisieren, Käsebruch, Fett in der Trockenmasse, Conchieren), sonst ein Bild. | Abläufe sehen statt auswendig lernen. | groß, ein Clip als Probe | Probe ansehen |
 | 6 | **Kundenfälle in Schritten:** Bedarf klären, Ware empfehlen, Einwand beantworten, je mit Begründung. | Übt das Beraten. Quizfragen allein leisten das nicht (siehe unten). | mittel | Fälle aus der Praxis von Benedikt |
 | 7 | **Übergabe an Kahoot oder LMS.at:** Fragen aus den CSV-Dateien erzeugen statt abtippen. | Abwechslung, in LMS.at automatische Korrektur. | klein je Thema | welches Thema |
@@ -39,12 +39,12 @@ nachgeschlagen. **Nr. 1 und 2 sind seit 22.12. gebaut** (Auftrag Benedikt), der 
   verschwand der Schaden, ein Gewinn blieb aus (Bastani u. a., PNAS 2025). Dazu Kosten, Konten, Datenschutz.
 - **Ranglisten einzelner Lehrlinge** und **noch mehr Fragen.**
 
-**Befunde an den Fragen (noch offen)**
+**Befunde an den Fragen (erledigt 22. und 23.12.)**
 
 - Richtig/Falsch lässt sich in manchen Themen erraten: Diät 9 von 10 „falsch“, Biowaren 6 von 8.
 - Wörter wie „immer“, „nur“, „ausschließlich“ stehen in 12 % der falschen, aber nur in 5 % der richtigen
   Antworten (Multiple Choice). Mitnehmen beim Ausrichten auf die Fragenkataloge (bis Fr 08.01.).
-- Klassenmodus auf 1280 × 720: Bei 35 von 345 Fragen zur 2. SA muss man zum Knopf „Auflösen“ scrollen.
+- Klassenmodus auf 1280 × 720: Bei 35 von 345 Fragen zur 2. SA musste man zum Knopf „Auflösen“ scrollen. Seit 23.12. passt alles.
 
 ---
 

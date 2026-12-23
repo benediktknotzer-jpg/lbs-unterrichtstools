@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="de-AT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="robots" content="noindex">
+  <title>Lernkartei · Warenkunde-Quiz</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/knb-stil.css?v=2026-10-24">
+  <style>
+    /* Lernkartei zum Ausdrucken: die Karteikarten eines Themas, acht Karten je A4-Blatt.
+       Bildschirm und Druck zeigen dieselben Blätter in Millimetern. */
+    body { --knb-breite: 212mm; }
+    .lk-wahl { display: flex; flex-wrap: wrap; gap: 0.6rem 1.2rem; align-items: center; margin: 0.8rem 0; }
+    .lk-wahl label { display: flex; gap: 0.4rem; align-items: center; max-width: 100%; }
+    .lk-wahl select { font: inherit; padding: 0.3rem 0.4rem; min-width: 0; flex: 1 1 auto; }
+    .lk-wahl button { font: inherit; font-weight: 700; color: #fff; background: var(--knb-blau);
+      border: 0; border-radius: var(--knb-radius); padding: 0.6rem 1.2rem; min-height: 2.75rem; cursor: pointer; }
+    #lk-blaetter { overflow-x: auto; }
+    .lk-blatt { width: 210mm; height: 296mm; margin: 0 auto 8mm; background: #fff; box-sizing: border-box;
+      display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(4, 74mm);
+      box-shadow: 0 0 3mm rgba(0, 0, 0, 0.25); }
+    .lk-karte { box-sizing: border-box; border: 0.2mm dashed var(--knb-rahmen); padding: 5mm 6mm 4mm;
+      display: flex; flex-direction: column; overflow: hidden; line-height: 1.25; }
+    .lk-kopf { display: flex; justify-content: space-between; gap: 3mm; font-size: 8pt; font-weight: 700;
+      color: var(--knb-blau); border-bottom: 0.5mm solid var(--knb-gelb); padding-bottom: 1mm; }
+    .lk-text { flex: 1; min-height: 0; overflow: hidden; display: flex; flex-direction: column;
+      justify-content: center; font-size: 14pt; }
+    .lk-frage .lk-text { font-weight: 700; text-align: center; }
+    .lk-text p { margin: 0; }
+    .lk-text ul, .lk-text ol { margin: 0; padding-left: 1.1em; }
+    .lk-text li { margin: 0 0 0.15em; }
+    .lk-anleitung .lk-text { font-weight: 400; text-align: left; }
+    @media print {
+      @page { size: A4 portrait; margin: 0; }
+      .knb-kopf, .knb-fuss, .lk-steuerung { display: none; }
+      body, .knb-inhalt { display: block; margin: 0; padding: 0; max-width: none; background: #fff; }
+      #lk-blaetter { overflow: visible; }
+      .lk-blatt { margin: 0; box-shadow: none; break-after: page; }
+      .lk-blatt:last-child { break-after: auto; }
+      * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <header class="knb-kopf">
+    <div class="knb-kopf-inhalt">
+      <div class="knb-kopf-text">
+        <h1 class="knb-titel">Lernkartei: Warenkunde</h1>
+        <p class="knb-kopf-fach">Für die Lehrkraft · Karteikarten zum Ausdrucken und Ausschneiden</p>
+      </div>
+      <img class="knb-logo" src="bilder/lbs-logo.png" width="286" height="109"
+           alt="Landesberufsschule Theresienfeld">
+    </div>
+  </header>
+
+  <main class="knb-inhalt">
+    <div class="lk-steuerung">
+      <div class="lk-wahl">
+        <label>Thema <select id="lk-thema"></select></label>
+        <label>Druck <select id="lk-art">
+          <option value="duplex">beidseitig, über die lange Seite wenden</option>
+          <option value="falten">einseitig, zum Falten in der Mitte</option>
+        </select></label>
+        <button type="button" id="lk-druck">Drucken</button>
+      </div>
+      <p class="knb-anleitung" id="lk-info" aria-live="polite"></p>
+      <div id="lk-fehler" class="knb-hinweis" hidden></div>
+    </div>
+    <div id="lk-blaetter"></div>
+  </main>
+
+  <footer class="knb-fuss">
+    <div class="knb-fuss-inhalt">
+      <p>Benedikt Knotzer | knb</p>
+      <p>LBS Theresienfeld</p>
+    </div>
+  </footer>
+
+  <script src="js/csv.js?v=2026-10-25b"></script>
+  <script>
+    // karten.html?thema=eier.csv&art=falten – liest dieselben CSV-Dateien wie das Quiz, nur Typ OF.
+    (function () {
+      'use strict';
+      var JE_BLATT = { duplex: 8, falten: 4 };
+      var ANLEITUNG = [
+        'Lies die Frage und sag die Antwort laut. Erst dann umdrehen.',
+        'Gewusst: Karte ins nächste Fach. Nicht gewusst: zurück ins erste Fach.',
+        'Fach 1 jeden Tag, Fach 2 nach drei Tagen, Fach 3 nach einer Woche.',
+        'Höchstens zehn neue Karten auf einmal.'
+      ];
+      function $(id) { return document.getElementById(id); }
+      var params = new URLSearchParams(location.search);
+      var karten = [];
+
+      function el(tag, cls, text) {
+        var e = document.createElement(tag);
+        if (cls) e.className = cls;
+        if (text != null) e.textContent = text;
+        return e;
+      }
+
+      // Musterantworten trennen Punkte mit „ · “ – auf der Karte wird daraus eine Liste
+      function inhalt(text, geordnet) {
+        var teile = Array.isArray(text) ? text : text.split(/\s+·\s+/);
+        if (teile.length < 2) return el('p', null, teile[0]);
+        var liste = el(geordnet ? 'ol' : 'ul');
+        teile.forEach(function (t) { liste.appendChild(el('li', null, t)); });
+        return liste;
+      }
+
+      function seite(karte, istFrage) {
+        var d = el('div', 'lk-karte ' + (istFrage ? 'lk-frage' : 'lk-antwort') + (karte && karte.anleitung ? ' lk-anleitung' : ''));
+        if (!karte) return d;
+        var kopf = el('div', 'lk-kopf');
+        kopf.appendChild(el('span', null, karte.titel));
+        kopf.appendChild(el('span', null, karte.anleitung ? 'So lernst du' : (istFrage ? 'Frage ' : 'Antwort ') + karte.nr));
+        d.appendChild(kopf);
+        var t = el('div', 'lk-text');
+        t.appendChild(istFrage ? (karte.anleitung ? inhalt(karte.frage, true) : el('p', null, karte.frage)) : inhalt(karte.antwort));
+        d.appendChild(t);
+        return d;
+      }
+
+      // Schrift verkleinern, bis der Text auf die Karte passt; unter 7 pt nicht (dann Meldung)
+      function passeAn(d) {
+        var t = d.querySelector('.lk-text');
+        if (!t) return true;
+        for (var pt = 14; pt >= 7; pt -= 0.5) {
+          t.style.fontSize = pt + 'pt';
+          if (t.scrollHeight <= t.clientHeight) return true;
+        }
+        return false;
+      }
+
+      function zeichne() {
+        var art = $('lk-art').value;
+        var je = JE_BLATT[art];
+        var ziel = $('lk-blaetter');
+        ziel.textContent = '';
+        var blaetter = 0;
+        for (var i = 0; i < karten.length; i += je) {
+          var teil = karten.slice(i, i + je);
+          while (teil.length < je) teil.push(null);
+          var vorne = el('div', 'lk-blatt');
+          if (art === 'falten') {
+            teil.forEach(function (k) { vorne.appendChild(seite(k, true)); vorne.appendChild(seite(k, false)); });
+            ziel.appendChild(vorne);
+          } else {
+            var hinten = el('div', 'lk-blatt');
+            teil.forEach(function (k) { vorne.appendChild(seite(k, true)); });
+            // Rückseite spiegeln: Beim Wenden über die lange Seite tauschen links und rechts
+            for (var z = 0; z < je; z += 2) {
+              hinten.appendChild(seite(teil[z + 1], false));
+              hinten.appendChild(seite(teil[z], false));
+            }
+            ziel.appendChild(vorne);
+            ziel.appendChild(hinten);
+          }
+          blaetter++;
+        }
+        var zuLang = [].filter.call(ziel.querySelectorAll('.lk-karte'), function (d) { return !passeAn(d); }).length;
+        $('lk-info').textContent = (karten.length - 1) + ' Karten und eine Anleitung auf ' + blaetter +
+          (blaetter === 1 ? ' Blatt' : ' Blättern') + ' A4. Beim Drucken „Tatsächliche Größe“ (100 %) und keine Ränder wählen.' +
+          (zuLang ? ' Achtung: ' + zuLang + ' Texte sind zu lang für eine Karte.' : '');
+        var u = new URL(location.href);
+        u.searchParams.set('thema', $('lk-thema').value);
+        u.searchParams.set('art', art);
+        history.replaceState(null, '', u);
+      }
+
+      function melde(e) { $('lk-fehler').textContent = e.message; $('lk-fehler').hidden = false; $('lk-info').textContent = ''; }
+
+      function ladeThema() {
+        var datei = $('lk-thema').value;
+        var titel = $('lk-thema').selectedOptions[0].textContent;
+        $('lk-fehler').hidden = true;
+        $('lk-info').textContent = 'Lädt …';
+        fetch('daten/' + datei, { cache: 'no-cache' }).then(function (r) {
+          if (!r.ok) throw new Error('Datei ' + datei + ' nicht gefunden (' + r.status + ').');
+          return r.arrayBuffer();
+        }).then(function (buf) {
+          if ($('lk-thema').value !== datei) return;   // inzwischen anderes Thema gewählt
+          var p = QuizDaten.parseCsv(QuizDaten.dekodiere(buf).text, ';');
+          var kopf = p.datensaetze[0].felder.map(function (f) { return f.trim().toLowerCase(); });
+          var spalte = function (d, name) { return (d.felder[kopf.indexOf(name)] || '').trim(); };
+          karten = p.datensaetze.slice(1).filter(function (d) { return spalte(d, 'typ') === 'OF'; })
+            .map(function (d, i) {
+              return { titel: titel, nr: i + 1, frage: spalte(d, 'frage'), antwort: spalte(d, 'richtig') };
+            });
+          karten.unshift({ titel: titel, anleitung: true, frage: ANLEITUNG, antwort: 'Name: ______________________' });
+          zeichne();
+        }).catch(melde);
+      }
+
+      fetch('daten/themen.json', { cache: 'no-cache' }).then(function (r) { return r.json(); })
+        .then(function (themen) {
+          themen.filter(function (t) { return t.datei; }).forEach(function (t) {
+            $('lk-thema').appendChild(new Option(t.titel, t.datei));
+          });
+          var wunsch = params.get('thema');
+          if ([].some.call($('lk-thema').options, function (o) { return o.value === wunsch; })) $('lk-thema').value = wunsch;
+          if (JE_BLATT[params.get('art')]) $('lk-art').value = params.get('art');
+          ladeThema();
+        }).catch(melde);
+
+      $('lk-thema').addEventListener('change', ladeThema);
+      $('lk-art').addEventListener('change', zeichne);
+      $('lk-druck').addEventListener('click', function () { window.print(); });
+    })();
+  </script>
+</body>
+</html>

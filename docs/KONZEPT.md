@@ -1,11 +1,24 @@
 # Konzept: Warenkunde-Quiz mit Klassen-Freigabe
 
-Stand: 22. Dezember 2026 · für Benedikt Knotzer (knb)
+Stand: 23. Dezember 2026 · für Benedikt Knotzer (knb)
 
 ## Stand
 
 Übergabe für einen neuen Chat (`/uebergabe` liest diesen Abschnitt und „Offene Punkte“).
 Bei jedem Commit aktualisieren.
+
+**23.12. – Weiter gebaut (Auftrag Benedikt):**
+- **Klassenquiz mit zwei Abstimmungen:** Knopf „Zu zweit begründen“ (2 Minuten), danach „Zweite Abstimmung“, dann
+  auflösen. Kopf und Schrift passen sich an, damit alles ohne Scrollen auf das Smartboard passt (1280 × 720, alle 662
+  Fragen geprüft, kleinste Schrift 70 %).
+- **Lernkartei zum Ausdrucken:** `karten.html`, acht Karten je A4-Blatt, beidseitig oder zum Falten, mit
+  Anleitung. Verlinkt in `durchsicht.html`. Ersetzt die Lernkartei am Handy, es wird nichts gespeichert.
+- **Erratbare Antworten entschärft:** 31 Fragen, vor allem Themen ab Jänner. Richtig/Falsch bei Inventur jetzt 1 : 1,
+  bei Spielzeug 4 : 4.
+- **Gekürzt** (Benedikt: beide Gruppen streichen): Fette 79 → 36, Kakao 83 → 44, Diät 68 → 35. Karteikarten
+  unverändert. Listen: `docs/streichlisten/*-kuerzung-2026-12-23.md`.
+- **Erklärfilme** baut eine Sitzung in der Materialsammlung (zuerst Kakao, für Di 12.01.). In der App ist dafür noch
+  nichts eingebaut.
 
 **22.12. – Quiz auf „du“ umgestellt (Benedikt):** 348 Zeilen in den CSVs, alle Texte der App und das
 Zugangsblatt. „Sie“ steht nur noch in Gesprächen mit Kunden und für die Ware („Sie wird conchiert“).
@@ -148,21 +161,21 @@ Benedikt sieht das Quiz online durch**, dann Format, Effekte und selbst korrigie
 
 | Thema | Datei | Quiz | Karten | Fragenkatalog | Buch |
 |-------|-------|-----:|-------:|---------------|------|
-| Wiederholung zur 1. Schularbeit | `"mix"` + `auswahl` | 273 | 62 | – (Stoff SA1 II. LG) | – |
-| Wiederholung zur 2. Schularbeit | `"mix"` + `auswahl` | 482 | 128 | – (Stoff SA2 II. LG) | – |
-| Milch & Milchprodukte | `milch-milchprodukte.csv` | 72 (10 OA) | 15 | Katalog W1 | S. 89–95 |
-| Käse | `kaese.csv` | 85 (10 OA) | 16 = Katalog W2 II. LG | Katalog W2 | S. 100–113 |
-| Fleisch & Rindfleisch | `fleisch-rindfleisch.csv` | 89 (8 OA) | 12 = Katalog W4 II. LG | Katalog W4 | S. 118–133, AMA-Broschüre |
-| Verkaufsgespräch, CI & Verpackung | `verkauf-marketing.csv` | 51 | 18 | Katalog W4 Teil 1 | kein Buch |
+| Wiederholung zur 1. Schularbeit | `"mix"` + `auswahl` | 261 | 62 | – (Stoff SA1 II. LG) | – |
+| Wiederholung zur 2. Schularbeit | `"mix"` + `auswahl` | 400 | 114 | – (Stoff SA2 II. LG) | – |
+| Milch & Milchprodukte | `milch-milchprodukte.csv` | 66 (10 OA) | 15 | Katalog W1 | S. 89–95 |
+| Käse | `kaese.csv` | 71 (10 OA) | 16 = Katalog W2 II. LG | Katalog W2 | S. 100–113 |
+| Fleisch & Rindfleisch | `fleisch-rindfleisch.csv` | 74 (8 OA) | 12 = Katalog W4 II. LG | Katalog W4 | S. 118–133, AMA-Broschüre |
+| Verkaufsgespräch, CI & Verpackung | `verkauf-marketing.csv` | 62 (1 OA) | 18 | Katalog W4 Teil 1 | kein Buch |
 | Feinkost, Fertigkost & Zusatzverkauf | `feinkost-zusatzverkauf.csv` | 83 (6 OA) | 12 = Katalog W5 II. LG | Katalog W5 | S. 148, 150 |
 | Eier | `eier.csv` | 54 (7 OA) | 12 = Katalog W6 II. LG | Katalog W6 | S. 114–117 |
 | Fische, Krusten- & Weichtiere | `fische.csv` | 79 (6 OA) | 40 = Katalog W6 Teil 1 und 2 II. LG | Katalog W6 Teil 1 und 2 | S. 153–159 |
 | Inventurdifferenzen | `inventurdifferenzen.csv` | 28 (4 OA) | 4 | – (kein Warenkunde) | IB laut Terminal S. 88 |
-| Speisefette & Speiseöle | `speisefette-oele.csv` | 73 | 15 | Entwurf (15) | S. 166–172 |
-| Kakao & Schokolade | `kakao-schokolade.csv` | 77 | 20 | LAP-Fragen W7 (20) | S. 248–252 |
-| Diätetische Lebensmittel | `diaetetische-lebensmittel.csv` | 62 | 13 | Entwurf (13) | S. 32, 79, 80 |
+| Speisefette & Speiseöle | `speisefette-oele.csv` | 36 (6 OA) | 12 | Entwurf (15) | S. 166–172 |
+| Kakao & Schokolade | `kakao-schokolade.csv` | 44 (6 OA) | 20 | LAP-Fragen W7 (20) | S. 248–252 |
+| Diätetische Lebensmittel | `diaetetische-lebensmittel.csv` | 35 (6 OA) | 7 | Entwurf (13) | S. 32, 79, 80 |
 | Biowaren | `biowaren.csv` | 41 (5 OA) | 5 | Entwurf (12) | S. 35 |
-| Kindernährmittel | `kindernaehrmittel.csv` | 42 | 13 | Entwurf (13) | S. 205–206 |
+| Kindernährmittel | `kindernaehrmittel.csv` | 42 | 12 | Entwurf (13) | S. 205–206 |
 | Beratungsfälle | `beratungsfaelle.csv` | 27 | 3 | – (themenübergreifend) | – |
 | Textilien (Non-Food) | `textilien.csv` | 42 | 15 | Entwurf (15) | kein Buch, IB W9 |
 | Spielzeug & Prüfsiegel (Non-Food) | `spielzeug.csv` | 41 | 14 | Entwurf (14) | kein Buch, IB W10 |

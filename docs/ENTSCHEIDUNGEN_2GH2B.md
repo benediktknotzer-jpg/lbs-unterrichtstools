@@ -21,7 +21,7 @@ Zeilen werden abgehakt (✔ mit Datum).
 | 9 | Karpfen und Rotbarsch | Die Sitzung in der Materialsammlung korrigiert die Katalog-Lösung Fische Teil 1 Frage 3 (mittelfett, Buch S. 154). Teil 2 Frage 14: über 100 °C. |
 | 10 | Fische, 8 Katalogfragen ohne Quizfrage | **Je Frage Karteikarte und mindestens eine Quizfrage**, am Buch S. 153–165 geprüft. Wortlaut-Abweichungen (Hering-Handelsbezeichnungen, Kaviar): Buch gilt, Abweichung an die Materialsammlung melden. |
 | 11 | Feinkost, Film-Fragen und „Verkaufen im Großhandel“ | **Bleiben im Thema**; ins Mischquiz zur 2. SA nur, was die Stoffbekanntgabe nennt. |
-| 12 | Bio-Kontrollnummer | **Auf 2 Fragen kürzen** (wozu, wo), raus aus dem Mischquiz, nach der Entscheidung in der Materialsammlung (bis 13.01.) angleichen. |
+| 12 | Bio-Kontrollnummer | **Auf 2 Fragen kürzen** (wozu, wo), raus aus dem Mischquiz, nach der Entscheidung in der Materialsammlung (bis 13.01.) angleichen. **Benedikt 22.12.: Die zwei Fragen bleiben so.** Sie hängen nicht vom Muster der Nummer ab. |
 | 13 | Fragetyp OA | **Ausweiten:** je 5–8 OA für Fleisch, Eier, Fette, Kakao, Diät; nur Aufzählungen, Fachbegriffe, Zahlen aus dem Katalog, jede gegen `js/oa.js` geprüft. |
 | 14 | Textilien, 11 Fragen „bitte prüfen“ | **Claude prüft mit zwei unabhängigen Quellen**, ohne Beleg streichen. |
 | 15 | W10-Kataloge | **Kein DOCX-Katalog.** Karteikarten bleiben, wie sie sind. |
@@ -48,6 +48,7 @@ Zeilen werden abgehakt (✔ mit Datum).
 | ✔ 22.12. | Fette (Karte 4 neu, 79, 85, 88 streichen, OA), Kakao (OA), Diät (74, 75 streichen, OF 66 Hafer am Buch, OA), Bio (11, 12 vervollständigen, 45, 47, 51–54 streichen, Kontrollnummer auf 2), Kindernährmittel (6, 11 vervollständigen, 50, 55 streichen, „ab dem 4. Monat“). | 2, 12, 13 |
 | Di 12.01. | Mischquiz zur 2. SA gegen SA2 II. LG und Stoffbekanntgabe (Feinkost-Film und Großhandel danach). | 8, 11 |
 | ✔ 22.12. | Textilien: 11 Fragen mit zwei Quellen prüfen. | 14 |
+| ✔ 23.12. | Kürzung, beide Gruppen von Benedikt freigegeben: Fette 79 → 36, Kakao 83 → 44, Diät 68 → 35. | 3 |
 
 Nebenbei beim Ausrichten: Wochennummern in `quelle` auf den II. LG umstellen.
 

@@ -54,6 +54,7 @@
       <label>Fragetyp <select id="ds-typ"><option value="">alle</option></select></label>
       <label><input type="checkbox" id="ds-zahlen"> nur Fragen mit Zahlen</label>
       <label>Suche <input type="search" id="ds-suche" placeholder="z. B. Pasteur"></label>
+      <a id="ds-karten" href="karten.html">Lernkartei zu diesem Thema drucken</a>
     </div>
     <p class="ds-zahl" id="ds-zahl"></p>
     <div id="ds-fehler" class="knb-hinweis" hidden></div>
@@ -176,6 +177,7 @@
       }
 
       function ladeThema(datei) {
+        document.getElementById('ds-karten').href = 'karten.html?thema=' + encodeURIComponent(datei);
         fehler.hidden = true;
         liste.textContent = '';
         zahl.textContent = 'Lädt …';

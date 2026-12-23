@@ -82,6 +82,10 @@ entscheiden“). Das Quiz hat die Fragen dazu aus dem Mischquiz zur 2. SA genomm
 zwei: wozu die Nummer dient und wo sie steht. Nach eurer Entscheidung bitte im Quiz-Projekt Bescheid
 geben (siehe G).
 
+**Entschieden (Benedikt 22.12.):** Das Muster aus dem Buch bleibt auf den Blättern, dazu ein Hinweis direkt
+beim Muster: veraltet, heute steht der Code der Kontrollstelle auf der Ware, zum Beispiel AT-BIO-301. Kein
+Umbau. Das Quiz bleibt, wie es ist. Umsetzung in der Materialsammlung bis Mi 13.01.
+
 ## F · Milch W1: prüfen, ob erledigt (Auftrag vom 10.11.)
 
 Am 10.11. ging dieser Auftrag schon hinaus. Bitte prüfen, ob er umgesetzt ist:

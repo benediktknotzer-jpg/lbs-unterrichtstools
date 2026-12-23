@@ -21,8 +21,11 @@
 
   // Klassenmodus: so viele Sekunden haben die Teams je Frage
   var KLASSE_SEKUNDEN = 30;
+  // Zwischen zwei Abstimmungen: so lange begründen die Lehrlinge zu zweit
+  var KLASSE_BEGRUENDEN = 120;
   var KLASSE_HINWEIS = ' Für das Smartboard: nur Multiple Choice und Richtig/Falsch, ' + KLASSE_SEKUNDEN +
-    ' Sekunden je Frage, zwei Teams mit A-B-C-D-Karten.';
+    ' Sekunden je Frage, zwei Teams mit A-B-C-D-Karten. Sind sich die Karten nicht einig: ' +
+    '„Zu zweit begründen“, danach noch einmal abstimmen.';
 
   // Notenschlüssel der LBS Theresienfeld wie bei den Schularbeiten (100 Punkte = 100 %):
   // 100–91 Sehr gut · 90–81 Gut · 80–61 Befriedigend · 60–51 Genügend · 50–0 Nicht genügend
@@ -139,6 +142,7 @@
     if (name !== 'quiz') stoppeUhr();
     // Große Schrift fürs Smartboard nur während des Klassenquiz
     document.body.classList.toggle('klassenmodus', name === 'quiz' && !!runde && runde.art === 'klasse');
+    if (name !== 'quiz') passeKlasseAn();
     aktuelleAnsicht = name;
     if (verlauf === 'push') history.pushState({ ansicht: name }, '');
     else if (verlauf === 'replace') history.replaceState({ ansicht: name }, '');
@@ -146,6 +150,19 @@
     var h = $('ansicht-' + name).querySelector('h2');
     if (h) h.focus({ preventScroll: true });
   }
+
+  /* Klassenquiz: Schrift schrittweise verkleinern, bis Frage und Knöpfe ohne Scrollen auf das
+     Smartboard passen. Alle Größen hängen an rem, darum genügt die Schriftgröße der Seite.
+     Unter 70 % wird nicht verkleinert, sonst liest es hinten niemand mehr. */
+  function passeKlasseAn() {
+    var seite = document.documentElement;
+    seite.style.fontSize = '';
+    if (!document.body.classList.contains('klassenmodus')) return;
+    for (var p = 95; p >= 70 && seite.scrollHeight > window.innerHeight; p -= 5) {
+      seite.style.fontSize = p + '%';
+    }
+  }
+  window.addEventListener('resize', passeKlasseAn);
 
   // Zurück-Taste / Wischgeste des Handys
   window.addEventListener('popstate', function (ev) {
@@ -775,7 +792,7 @@
       var feld = $('quiz-antworten');
       leere(feld);
       if (runde.art === 'karten') zeigeKarte(v, feld);
-      else zeigeKlasse(v, feld);
+      else { zeigeKlasse(v, feld); passeKlasseAn(); }
       window.scrollTo(0, 0);
       $('quiz-frage').focus({ preventScroll: true });
       return;
@@ -1049,14 +1066,43 @@
     });
     bereich.appendChild(box);
 
+    var reihe = el('div', 'knopf-reihe klasse-knoepfe');
     var aufloesen = knopf('knopf haupt', 'Auflösen');
     aufloesen.id = 'klasse-aufloesen';
-    bereich.appendChild(aufloesen);
-    starteUhr(KLASSE_SEKUNDEN, function () { aufloesen.classList.add('dringend'); });
+    var begruenden = knopf('knopf', 'Zu zweit begründen');
+    begruenden.id = 'klasse-begruenden';
+    reihe.appendChild(aufloesen);
+    reihe.appendChild(begruenden);
+    bereich.appendChild(reihe);
+    function dringend(k) {
+      [aufloesen, begruenden].forEach(function (b) { b.classList.toggle('dringend', b === k); });
+    }
+    starteUhr(KLASSE_SEKUNDEN, function () { dringend(aufloesen); });
+
+    /* Zwei Abstimmungen: Das Ergebnis der ersten bleibt offen, sonst laufen viele der Mehrheit nach.
+       Erst zu zweit begründen, dann noch einmal Karten hoch, dann auflösen. */
+    var besprochen = false;
+    begruenden.addEventListener('click', function () {
+      if (!besprochen) {
+        besprochen = true;
+        $('quiz-anleitung').textContent = 'Karten weg. Erklärt euch zu zweit: Warum stimmt deine Antwort, ' +
+          'warum die anderen nicht?';
+        begruenden.textContent = 'Zweite Abstimmung';
+        starteUhr(KLASSE_BEGRUENDEN, function () { dringend(begruenden); });
+        passeKlasseAn();
+        return;
+      }
+      begruenden.remove();
+      $('quiz-anleitung').textContent = 'Zweite Abstimmung: Karten hoch! Du darfst deine Antwort ändern.';
+      starteUhr(KLASSE_SEKUNDEN, function () { dringend(aufloesen); });
+      dringend(null);
+      aufloesen.focus({ preventScroll: true });
+      passeKlasseAn();
+    });
 
     aufloesen.addEventListener('click', function () {
       stoppeUhr();
-      aufloesen.remove();
+      reihe.remove();
       felder.forEach(function (d, i) {
         if (i === richtigIdx) markiere(d, true);
         else d.classList.add('gedimmt');
@@ -1083,6 +1129,7 @@
         });
       akt.hidden = false;
       setzeFortschritt(runde.pos + 1);
+      passeKlasseAn();
       akt.firstChild.focus({ preventScroll: true });
       akt.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     });

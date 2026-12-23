@@ -95,6 +95,8 @@ steht nur dort, wo ein Befehl oder Pfad ihn braucht (in Backticks), dazu `tools/
   fallen weg. Quizfragen außerhalb des Katalogs bleiben, wenn sie im Buch oder IB stehen. Die
   Mischquiz „Wiederholung zur 1./2. Schularbeit“ enthalten nur SA-Stoff (Unterthemen je SA).
   Alle Entscheidungen vom 12.11. und der Umsetzungsplan: `docs/ENTSCHEIDUNGEN_2GH2B.md`.
+- Lernkartei zum Ausdrucken: `karten.html?thema=<datei>.csv` druckt die Karteikarten (OF) eines Themas, acht je
+  A4-Blatt, beidseitig oder zum Falten (`&art=falten`).
 - Durchsicht für die Lehrkraft: `durchsicht.html?thema=<datei>.csv` zeigt alle Fragen eines Themas
   mit Lösung, Erklärung und Quelle, Zahlen gelb, „bitte prüfen“ rot.
 - Fragen sollen den Unterrichtsstoff wiederholen: aus Arbeitsaufträgen, Lösungen und Infoblättern der

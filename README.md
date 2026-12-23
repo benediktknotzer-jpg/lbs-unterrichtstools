@@ -31,16 +31,19 @@ Ein Quiz für Lehrlinge im Lebensmittel-Großhandel (2. Klasse Fachpraktikum), o
   - **Klasse** – Klassenquiz am Smartboard: große Schrift, nur MC und Richtig/Falsch, 30 Sekunden
     Countdown, zwei Teams mit A-B-C-D-Karten, Lehrkraft löst auf und vergibt die Punkte, am Ende
     Teamstand und die Fragen, die kein Team konnte
+    Sind sich die Karten nicht einig: „Zu zweit begründen“ (2 Minuten), danach zweite Abstimmung, dann auflösen.
+- **Lernkartei zum Ausdrucken:** `karten.html` druckt die Karteikarten eines Themas, acht je A4-Blatt, beidseitig oder
+  zum Falten. Auch über die Durchsicht erreichbar.
 - Acht Fragetypen: Multiple Choice (MC), Mehrfachauswahl mit mehreren richtigen Antworten (MM),
   Richtig/Falsch (RF), Zuordnen (ZU), Reihenfolge (RH), Lückentext (LT) – alles per Antippen –,
   offene Antworten (OA), die die Lehrlinge eintippen und das Quiz selbst korrigiert, und offene
   Fragen (OF) für die Karteikarten
 - **Klassen-Codes**: Jede Klasse sieht nur die Themen ihrer Klasse (`daten/zugaenge.json`)
-- Themen derzeit (2. Klasse, 936 Quizfragen und 236 Karteikarten): **Milch & Milchprodukte** (72),
-  **Käse** (88), **Fleisch & Rindfleisch** (82), **Verkaufsgespräch, CI & Verpackung** (51),
-  **Feinkost, Fertigkost & Zusatzverkauf** (77), **Eier** (47), **Fische, Krusten- & Weichtiere** (64),
-  **Inventurdifferenzen** (24), **Speisefette & Speiseöle** (73), **Kakao & Schokolade** (77),
-  **Diätetische Lebensmittel** (62), **Biowaren** (42), **Kindernährmittel** (42),
+- Themen derzeit (2. Klasse, 850 Quizfragen und 229 Karteikarten): **Milch & Milchprodukte** (66),
+  **Käse** (71), **Fleisch & Rindfleisch** (74), **Verkaufsgespräch, CI & Verpackung** (62),
+  **Feinkost, Fertigkost & Zusatzverkauf** (83), **Eier** (54), **Fische, Krusten- & Weichtiere** (79),
+  **Inventurdifferenzen** (28), **Speisefette & Speiseöle** (36), **Kakao & Schokolade** (44),
+  **Diätetische Lebensmittel** (35), **Biowaren** (41), **Kindernährmittel** (42),
   **Beratungsfälle** (27), **Textilien** (42), **Spielzeug & Prüfsiegel** (41),
   **Zeichen- und Malbedarf** (25) – dazu die Mischungen „Wiederholung zur 1. Schularbeit“ und
   „… zur 2. Schularbeit“

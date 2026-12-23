@@ -1046,11 +1046,7 @@ span.feld.luecke.ist-falsch strong {
   color: var(--knb-falsch);
 }
 
-#klasse-aufloesen {
-  margin-top: 1.1rem;
-}
-
-#klasse-aufloesen.dringend {
+.klasse-knoepfe .dringend {
   outline: 4px solid var(--knb-gelb);
   outline-offset: 2px;
 }
@@ -1060,7 +1056,32 @@ span.feld.luecke.ist-falsch strong {
 }
 
 body.klassenmodus {
-  --knb-breite: 64rem;
+  --knb-breite: 76rem;
+}
+
+/* Am Smartboard zählt jede Zeile: Kopf niedrig, Fußzeile weg */
+body.klassenmodus .knb-kopf-inhalt {
+  padding-top: 0.3rem;
+  padding-bottom: 0.3rem;
+}
+
+body.klassenmodus .knb-logo {
+  width: auto;
+  height: 2.6rem;
+}
+
+body.klassenmodus .knb-titel {
+  font-size: 1.3rem;
+}
+
+body.klassenmodus .knb-kopf-fach,
+body.klassenmodus .knb-fuss {
+  display: none;
+}
+
+body.klassenmodus .knb-inhalt {
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
 }
 
 body.klassenmodus .frage {
@@ -1099,6 +1120,14 @@ body.klassenmodus .rueckmeldung strong {
 @media (min-width: 48rem) {
   body.klassenmodus .antworten.klasse:not(.rf) {
     grid-template-columns: 1fr 1fr;
+  }
+
+  body.klassenmodus .klasse-knoepfe {
+    grid-template-columns: 2fr 1fr;
+  }
+
+  body.klassenmodus .team-knoepfe {
+    grid-template-columns: repeat(4, 1fr);
   }
 }
 

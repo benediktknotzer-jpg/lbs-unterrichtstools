@@ -56,7 +56,7 @@ Zugangsblatt `zugang.html?code=2GH2B-MILCH`. Durchsicht aller Fragen mit Lösung
 2. **Mischquiz:** „Wiederholung zur 1. Schularbeit“ und „… 2. Schularbeit“ sind nach dem I. LG
    zusammengestellt. Gegen die SA1 II. LG (`Woche_06…/13_SA1_FP_W6.docx`, Stoff W1–W4) und die SA2
    II. LG (`Woche_09…/13_SA2_FP_W9.docx`) prüfen, spätestens zur Stoffbekanntgabe (02.12. bzw. 12.01.).
-3. **Bio-Kontrollnummer:** Die Materialsammlung entscheidet bis 13.01. (Befund 9). Das Quiz Biowaren danach angleichen.
+3. **Bio-Kontrollnummer:** Entschieden am 22.12.: Buchmuster bleibt, Hinweis „veraltet, heute z. B. AT-BIO-301“ kommt auf die Blätter (Materialsammlung, bis 13.01.). Das Quiz bleibt, wie es ist (Benedikt 22.12.), die zwei Fragen hängen nicht vom Muster der Nummer ab.
 4. **Widersprüche Infoblatt gegen Buch** – vollständiger Auftrag mit Dateien, Fundstellen und Fristen:
    `docs/AUFTRAG_MATERIALSAMMLUNG_2GH2B.md` (12.11.). (entschieden 09.11., Belege in `docs/KONZEPT.md`). Das Quiz
    ist angepasst; **in der Materialsammlung nachziehen** (Unterlagen der Mappe I. LG, eingesetzt im II. LG):
